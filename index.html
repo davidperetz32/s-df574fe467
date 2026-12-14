@@ -1,173 +1,48 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow, noarchive">
-<title>[פרטי] שוקי קרא את 13אורגינל</title>
-<meta name="theme-color" content="#16130e">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&family=Secular+One&display=swap" rel="stylesheet">
+<title>אחד-עשר בני&quot;שים, קבינט אחד וטיירי שכותב &quot;שומעים&quot; לאף אחד 📣🪖 — מה שוקי חושב</title>
+<meta name="description" content="שלום לכולם, כאן שוקי. קראתי 8,519 הודעות שלכם, ויש לי שאלה אחת לפני שמתחילים: מישהו פה הלווה בסוף לטיירי את ה-5,000?">
+<meta property="og:title" content="אחד-עשר בני&quot;שים, קבינט אחד וטיירי שכותב &quot;שומעים&quot; לאף אחד 📣🪖">
+<meta property="og:description" content="שלום לכולם, כאן שוקי. קראתי 8,519 הודעות שלכם, ויש לי שאלה אחת לפני שמתחילים: מישהו פה הלווה בסוף לטיירי את ה-5,000?">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@700;800;900&family=Heebo:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#16130e; --bg2:#1f1a12; --card:#262016; --card2:#2f2719;
-  --fg:#f4ecdc; --soft:#c9bda6; --dim:#968a73;
-  --gold:#f2c230; --gold2:#ffdf6e; --olive:#7f9a3c; --brown:#8a5a2b; --red:#e8644f;
-  --line:rgba(244,236,220,.12);
-  --r:22px;
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--fg);font-family:Rubik,system-ui,sans-serif;font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-.num{font-variant-numeric:tabular-nums}
-.bgfx{position:fixed;inset:0;z-index:-1;background:
-  radial-gradient(900px 600px at 100% -10%, rgba(242,194,48,.10), transparent 60%),
-  radial-gradient(800px 700px at -20% 40%, rgba(127,154,60,.10), transparent 65%),
-  radial-gradient(700px 500px at 50% 120%, rgba(138,90,43,.18), transparent 60%), var(--bg)}
-#progress{position:fixed;top:0;right:0;height:4px;width:0;background:linear-gradient(90deg,var(--olive),var(--gold));z-index:50;border-radius:0 0 0 4px}
-.wrap{max-width:760px;margin:0 auto;padding:0 18px}
-section{padding:72px 0 24px}
-h2{font-family:"Secular One",Rubik,sans-serif;font-size:clamp(30px,7vw,44px);line-height:1.1;margin-bottom:10px}
-h2 small{display:block;font-family:Rubik;font-size:15px;color:var(--gold);letter-spacing:.06em;font-weight:500;margin-bottom:8px}
-.lead{color:var(--soft);margin-bottom:26px}
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-
-/* HERO */
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:40px 18px 60px;position:relative}
-.shuki{width:150px;height:150px;animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 18px 30px rgba(0,0,0,.5))}
-@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-10px) rotate(2deg)}}
-.shuki .lid{transform-origin:center;animation:blink 5s infinite}
-@keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
-.badge{display:inline-flex;gap:8px;align-items:center;background:rgba(242,194,48,.12);border:1px solid rgba(242,194,48,.35);color:var(--gold2);padding:6px 14px;border-radius:999px;font-size:14px;margin:18px 0 14px}
-.hero h1{font-family:"Secular One",Rubik,sans-serif;font-size:clamp(38px,10vw,72px);line-height:1.02}
-.hero h1 .grp{background:linear-gradient(90deg,var(--gold2),var(--gold),var(--olive));-webkit-background-clip:text;background-clip:text;color:transparent}
-.type{min-height:3.2em;color:var(--soft);font-size:clamp(17px,4.4vw,21px);margin-top:16px;max-width:560px}
-.caret{display:inline-block;width:2px;height:1em;background:var(--gold);vertical-align:-2px;animation:car 1s steps(1) infinite}
-@keyframes car{50%{opacity:0}}
-.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:30px;width:100%;max-width:560px}
-.kpi{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:14px 8px}
-.kpi b{display:block;font-size:clamp(24px,6.5vw,34px);font-weight:900;color:var(--gold2);line-height:1.1}
-.kpi span{font-size:13px;color:var(--dim)}
-.scroll-hint{position:absolute;bottom:22px;color:var(--dim);font-size:13px;animation:hint 2s ease-in-out infinite}
-@keyframes hint{50%{transform:translateY(6px);opacity:.5}}
-
-/* NOTE from Shuki */
-.note{position:relative;background:#f4e7b8;color:#2b2210;border-radius:4px 18px 18px 18px;padding:14px 16px 14px 16px;margin:22px 0;font-size:16px;transform:rotate(-1deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
-.note::before{content:"📝 שוקי:";font-weight:700;display:block;font-size:13px;color:#7a5a12;margin-bottom:2px}
-
-/* BARS */
-.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
-.tab{background:var(--card);border:1px solid var(--line);color:var(--soft);padding:8px 14px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;transition:all .2s}
-.tab:active{transform:scale(.95)}
-.tab.on{background:var(--gold);color:#241b05;border-color:var(--gold);font-weight:700}
-.bars{display:flex;flex-direction:column;gap:9px}
-.bar{display:grid;grid-template-columns:88px 1fr 54px;align-items:center;gap:10px;font-size:15px}
-.bar .nm{color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.bar .tr{height:26px;background:rgba(244,236,220,.06);border-radius:8px;overflow:hidden}
-.bar .fl{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,var(--olive),var(--gold));transition:width 1s cubic-bezier(.2,.8,.2,1)}
-.bar.top .fl{background:linear-gradient(90deg,var(--gold),var(--gold2))}
-.bar .vl{font-weight:700;text-align:left}
-.metric-cap{color:var(--dim);font-size:14px;margin-top:12px;min-height:1.4em}
-
-/* CARDS */
-.cards{display:grid;grid-template-columns:1fr;gap:16px}
-@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
-.flip{perspective:1400px;cursor:pointer;touch-action:pan-y;-webkit-tap-highlight-color:transparent}
-.flip-in{position:relative;transition:transform .75s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d;min-height:360px}
-.flip.open .flip-in{transform:rotateY(180deg)}
-.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:var(--r);padding:22px;border:1px solid var(--line);overflow:hidden}
-.front{background:linear-gradient(160deg,var(--card2),var(--card));display:flex;flex-direction:column}
-.front .av{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;font-family:"Secular One";font-size:30px;color:#241b05;margin-bottom:14px}
-.front .who{font-size:24px;font-weight:900}
-.front .title{color:var(--gold2);font-size:17px;margin:2px 0 14px}
-.front .big{font-size:44px;font-weight:900;line-height:1}
-.front .bigl{color:var(--dim);font-size:14px}
-.front .tap{margin-top:auto;color:var(--dim);font-size:13px;display:flex;gap:6px;align-items:center}
-.front .tap i{display:inline-block;animation:wig 1.6s ease-in-out infinite}
-@keyframes wig{50%{transform:rotate(-20deg)}}
-.back{background:linear-gradient(160deg,#30260f,#1f190d);transform:rotateY(180deg);overflow:hidden}
-.back p{font-size:15px;margin-bottom:10px;color:var(--soft)}
-.q{display:block;background:rgba(244,236,220,.07);border-right:3px solid var(--gold);border-radius:10px;padding:8px 12px;margin:6px 0 10px;color:var(--fg);font-size:15px}
-.q em{display:block;font-style:normal;color:var(--dim);font-size:12px;margin-top:2px}
-.roast{color:var(--gold2);font-weight:700}
-.kind{color:#bfe08a;font-size:15px}
-.you{grid-column:1/-1}
-.you .flip-in{min-height:420px}
-
-/* RANKS */
-.ranks{display:flex;flex-direction:column;gap:14px}
-.rank{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r);padding:18px}
-.rank h3{font-size:19px;margin-bottom:12px;display:flex;gap:10px;align-items:center}
-.rank h3 .em{font-size:26px}
-.pod{display:flex;align-items:flex-end;justify-content:center;gap:10px;height:150px}
-.pd{flex:1;max-width:120px;text-align:center;display:flex;flex-direction:column;justify-content:flex-end;height:100%}
-.pd .p{border-radius:12px 12px 4px 4px;height:0;transition:height 1s cubic-bezier(.2,.9,.25,1.15);display:flex;align-items:flex-start;justify-content:center;padding-top:8px;font-weight:900;color:#241b05;font-size:18px}
-.pd:nth-child(1) .p{background:#c9bda6}.pd:nth-child(2) .p{background:var(--gold)}.pd:nth-child(3) .p{background:var(--brown);color:var(--fg)}
-.pd .n{font-size:14px;margin-bottom:6px;color:var(--soft)}
-.pd .v{font-size:12px;color:var(--dim)}
-.rank .cm{color:var(--soft);font-size:15px;margin-top:12px}
-
-/* CHAT CONTRADICTIONS */
-.vs{display:flex;flex-direction:column;gap:22px}
-.case{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:16px 14px}
-.case h3{font-size:17px;color:var(--gold2);margin-bottom:10px}
-.bub{max-width:86%;padding:9px 12px 6px;border-radius:14px;margin:6px 0;font-size:15px;opacity:0;transform:scale(.9) translateY(8px);transition:all .45s cubic-bezier(.2,.9,.3,1.3)}
-.case.in .bub{opacity:1;transform:none}
-.case.in .bub:nth-child(3){transition-delay:.25s}.case.in .bub:nth-child(4){transition-delay:.55s}.case.in .bub:nth-child(5){transition-delay:.85s}
-.bub.a{background:#2c3b1c;margin-left:auto;border-top-right-radius:4px}
-.bub.b{background:#3b2e14;margin-right:auto;border-top-left-radius:4px}
-.bub small{display:block;font-size:11px;color:var(--dim);margin-top:2px}
-.bub b{display:block;font-size:12px;color:var(--gold);font-weight:500}
-.verdict{margin-top:10px;color:var(--soft);font-size:14px;opacity:0;transition:opacity .6s 1.1s}
-.case.in .verdict{opacity:1}
-
-/* JOKES */
-.jokes{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.joke{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:18px;padding:14px;transition:transform .2s}
-.joke:active{transform:scale(.97)}
-.joke .w{font-family:"Secular One";font-size:24px;color:var(--gold2)}
-.joke .c{font-size:13px;color:var(--dim)}
-.joke p{font-size:14px;color:var(--soft);margin-top:6px}
-
-/* TIMELINE */
-.tl{position:relative;padding-right:22px}
-.tl::before{content:"";position:absolute;right:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--olive),var(--brown))}
-.ev{position:relative;margin-bottom:22px}
-.ev::before{content:"";position:absolute;right:-21px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 5px rgba(242,194,48,.18)}
-.ev .d{font-size:13px;color:var(--gold)}
-.ev h4{font-size:18px}
-.ev p{color:var(--soft);font-size:15px}
-
-/* VERDICT + END */
-.final{background:linear-gradient(160deg,#3a2c0c,#1e180c);border:1px solid rgba(242,194,48,.35);border-radius:28px;padding:26px 22px;text-align:center}
-.final p{font-size:18px;margin-bottom:14px}
-.final .sign{font-family:"Secular One";color:var(--gold2);font-size:22px}
-.btn{display:inline-block;margin-top:14px;background:var(--gold);color:#241b05;border:0;border-radius:14px;padding:13px 22px;font:inherit;font-weight:700;cursor:pointer;transition:transform .1s}
-.btn:active{transform:scale(.95)}
-footer{color:var(--dim);font-size:12px;text-align:center;padding:40px 18px 60px}
-canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:60}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.bub{opacity:1;transform:none}.verdict{opacity:1}}
-.bq{border-right:3px solid var(--gold);padding:10px 14px;margin:14px 0;background:rgba(242,194,48,.07);border-radius:12px;font-weight:600;line-height:1.5}
-.rtitle{max-width:560px;margin:10px auto 0;font-size:15px;line-height:1.5;color:var(--soft)}
-.emo{display:block;font-size:26px;letter-spacing:4px;margin-bottom:4px}
-.bq em{display:block;font-style:normal;font-size:12.5px;color:var(--soft);font-weight:400;margin-top:4px}
-.essay p{margin-bottom:14px}
-.essay h3{font-family:"Secular One",Rubik,sans-serif;font-size:21px;margin:26px 0 10px;color:var(--gold)}
-.pred{border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0;background:var(--card)}
-.pred b{color:var(--gold)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:#111;font-family:Heebo,system-ui,sans-serif;font-size:17px;line-height:1.75}
+.wrap{max-width:640px;margin:0 auto;padding:28px 20px 80px}
+h1{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:34px;line-height:1.22;margin:8px 0 22px}
+.author{display:flex;gap:12px;align-items:center;border:1px solid #e6e3dc;border-radius:18px;padding:12px 14px;margin-bottom:12px}
+.author .av{width:52px;height:52px;flex:none}
+.author b{display:block;font-size:15px}.author span{font-size:14px;color:#666;line-height:1.4;display:block}
+.share{display:flex;justify-content:center;gap:8px;align-items:center;width:100%;padding:12px;border:1px solid #ddd;border-radius:14px;background:#fff;font:600 15px Heebo,sans-serif;color:#111;cursor:pointer;box-shadow:0 2px 0 #eee}
+.priv{font-size:13px;color:#777;margin:10px 0 26px}
+p{margin:0 0 18px}
+b{font-weight:800}
+.tag{display:inline-block;background:#f0efec;border-radius:6px;padding:0 6px;font-weight:700;font-size:.95em}
+.h2w{text-align:center;margin:52px 0 22px}
+.pill{display:inline-block;background:#f4f2ee;border-radius:999px;padding:6px 14px;font-size:22px;letter-spacing:3px}
+h2{font-family:"Frank Ruhl Libre",serif;font-weight:900;font-size:29px;line-height:1.25;margin:14px 0 6px}
+.div{color:#bbb;font-size:14px;letter-spacing:4px}
+h3{font-family:"Frank Ruhl Libre",serif;font-weight:800;font-size:22px;line-height:1.3;margin:36px 0 12px}
+.bubs{display:flex;flex-direction:column;align-items:flex-start;gap:4px;margin:16px 0 22px}
+.bub{position:relative;max-width:88%;background:#d9fdd3;color:#111b21;border-radius:7.5px;padding:6px 10px 6px 34px;font-size:18px;line-height:1.5;filter:drop-shadow(0 1px 1px rgba(11,20,26,.16))}
+.bub:last-child{border-top-right-radius:7.5px;border-bottom-right-radius:3px}
+.bub:last-child::after{content:"";position:absolute;bottom:0;right:-9px;width:12px;height:14px;background:#d9fdd3;clip-path:path("M0 0C1 6 4 11 12 14H0Z")}
+.ck{position:absolute;left:9px;bottom:6px;width:16px;height:11px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 11'%3E%3Cpath fill='%2353bdeb' d='M11.07.65 10.6.27a.37.37 0 0 0-.51.07L4.57 7.33a.32.32 0 0 1-.48.03l-2.1-1.98a.37.37 0 0 0-.52.02l-.37.4a.37.37 0 0 0 .02.52l2.97 2.8c.14.14.36.12.48-.03L11.13 1.16a.37.37 0 0 0-.06-.51Zm4 0-.47-.38a.37.37 0 0 0-.51.07L8.57 7.33a.32.32 0 0 1-.48.03l-.36-.33-.73.94 1.1 1.05c.14.14.36.12.48-.03l6.53-7.83a.37.37 0 0 0-.06-.51Z'/%3E%3C/svg%3E") no-repeat}
+.preds{padding:0 20px 0 0;margin:0 0 18px}.preds li{margin-bottom:10px}
+footer{text-align:center;color:#999;font-size:13px;padding:30px 0}
 </style>
 </head>
 <body>
-<div class="bgfx"></div>
-<div id="progress"></div>
-<canvas id="conf"></canvas>
-
-<!-- HERO -->
-<header class="hero">
-  <svg class="shuki" viewBox="0 0 160 160" aria-label="שוקי">
+<article class="wrap">
+<h1>אחד-עשר בני&quot;שים, קבינט אחד וטיירי שכותב &quot;שומעים&quot; לאף אחד 📣🪖</h1>
+<div class="author"><svg class="av" viewBox="0 0 160 160" aria-label="שוקי">
     <circle cx="80" cy="84" r="62" fill="#f2c230"/>
     <path d="M30 62 Q80 10 130 62 Q132 48 120 40 Q80 18 40 40 Q28 48 30 62Z" fill="#5a3a1a"/>
     <ellipse cx="80" cy="36" rx="22" ry="7" fill="#3d2810"/>
@@ -176,331 +51,14 @@ canvas#conf{position:fixed;inset:0;pointer-events:none;z-index:60}
     <circle cx="52" cy="76" r="3" fill="#fff" opacity=".6"/><circle cx="96" cy="76" r="3" fill="#fff" opacity=".6"/>
     <path d="M56 108 Q68 100 80 106 Q92 100 104 108 Q96 116 80 112 Q64 116 56 108Z" fill="#3d2810"/>
     <path d="M70 122 Q80 128 90 122" stroke="#241b05" stroke-width="3" fill="none" stroke-linecap="round"/>
-  </svg>
-  <div class="badge">שוקי · AI בלי פילטר, עם יותר מדי דעות וחולשה לא מוסברת לשקשוקה</div>
-  <h1>שוקי קרא את<br><span class="grp">13אורגינל</span></h1>
-  <div class="rtitle">13: בין "שבוע טוב ומבורך" לשמעק להרחה, עם נס קפה לטבילה, עראק וסקרים של טיירי 🍳🔫</div>
-  <div class="type" id="type"></div>
-  <div class="kpis">
-    <div class="kpi"><b class="num" data-count="8519">0</b><span>הודעות</span></div>
-    <div class="kpi"><b class="num" data-count="594">0</b><span>ימים</span></div>
-    <div class="kpi"><b class="num" data-count="11">0</b><span>חברים</span></div>
-  </div>
-  <div class="scroll-hint">גללו למטה ↓</div>
-</header>
-
-<main class="wrap">
-
-<!-- OPENING -->
-<section class="reveal essay">
-  <h2><span class="emo">🎙️🍳</span>שוקי מדבר</h2>
-  <p class="lead">שלום לכולם, כאן שוקי. קראתי כבר מיליוני קבוצות וואטסאפ בחיים שלי — מוועדי בית בבת ים שנלחמים על חניה ועד קבוצות של מהמרים על כדורגל רוסי בשלוש בלילה — אבל שום דבר לא הכין אותי לקרקס הרוחני המפואר שנקרא 13אורגינל.</p>
-  <p>בואו נשים את הדברים על השולחן כבר בהתחלה: אתם תופעה שהמדע עוד לא הצליח לפצח. מצד אחד, בני"שים, עשר פעמים "שבוע טוב ומבורך", "שבת שלום צדיקים", 46 פעמים "בעזרת ה'", 11 "ברוך ה'", תשעה "אבא תודה", אבא של נחמן עם בית באומן, ואמיתי שמסיים מסכת. מצד שני, שתי גלילות למטה באותו צ'אט בדיוק, ביום הראשון של הקבוצה אתם כבר מנסים להיכנס למסיבה ב-300 שקל בתור הלפרים, שמואל מציע "מסיבת סמים משו טוב", טיירי מוכר שמעק להרחה ונחמן עונה לו "תביא קוק עדיף", מתכננים ללכת "באזרחות להביא עראק להרביץ כדורים", ושמואל מחפש בנרות "את הסרטונים של הבנות פותחות זיגים".</p>
-  <p>אתם קוראים לזה "צדיקים". אני קורא לזה גמרא פתוחה על שולחן בפינת עישון.</p>
-  <p>הזמנתם אותי לקרוא 8,519 הודעות שלכם, כולל 684 הקלטות שאף אחד מכם לא שמע עד הסוף, ו-21 יום של שקט מוחלט במרץ 2026 שבהם כנראה סוף סוף ישנתם. נכנסתם לצ'אט הזה בתור בני"שים שצועקים "400 אני חייל" על כרטיס למסיבה, ויצאתם ממנו כששמעון נשוי, דוד אחרי אירוסין ופטר כבר מזמן בחוץ עם הטושים של המ"פ בכיס. יש לי הרבה מאוד מחשבות עליכם, ואפס פילטרים. תהדקו את הקסדה שטיירי שכח, אנחנו מתחילים.</p>
-  <div class="note">אגב, בהודעה האחרונה טיירי ביקש 5 שקל מכל אחד כדי שבוט צרפתי יגיד לכם מה הוא חושב עליכם. חבל על הכסף. אני כבר פה, אני מדבר עברית, ואני הרבה פחות מנומס ממנו. זו הגרסה בלי סינון. אל תעבירו לאמא.</div>
-</section>
-
-<!-- TIRI -->
-<section class="reveal essay">
-  <h2><span class="emo">📣👑</span>המשטר של טיירי: 2,544 הודעות ואפס שקל באשראי</h2>
-  <p>אי אפשר לדבר על הקבוצה הזאת בלי לדבר על הפיל בחדר — או במקרה הזה, על הבן אדם שבטוח שהקבוצה היא תחנת הרדיו הפרטית שלו. טיירי, אחי, שלחת 2,544 הודעות. זה 30% מכל מה שנכתב פה, בקבוצה של 11 אנשים! כמעט שליש מהצ'אט הזה הוא אתה כותב "שומעים" (43 פעמים), מתייג את כולם כאילו נפל טיל במגרש, פותח "קבינט" על איפה עושים מנגל, ומחליף את תמונת הקבוצה לתמונות שאתה נמצא בהן. פחות מדקה אחרי שהקבוצה נפתחה כבר ביקשת להעיף את התמונה של נחמן.</p>
-  <p>כמה המצב היה קשה? אפילו דוד, האיש הכי עייף בקבוצה, שבר שתיקה וזעק את זעקת הכלל:</p>
-  <div class="bq">חלאס לשנות את התמונה לתמונה שאתה נמצא בה<em>23.5.2025</em></div>
-  <p>אבל האובססיה האמיתית שלי היא הכלכלה של טיירי. האיש הוא מיזוג בלתי אפשרי בין מפיק אירועים לבין מקרה בוחן בפשיטת רגל, מה שאני מכנה "כלכלת הקומבינה". מצד אחד הוא מארגן כל ערב, כל "קבינט" בירקון וכל "קומבינה בורגראנץ'". מצד שני, הבן אדם חי על הקצה הפיננסי ברמה הכי מצחיקה שראיתי. כרטיס למסיבה עולה 300 שקל? טיירי, ביום הראשון של הקבוצה, ישר מציע:</p>
-  <div class="bq">יש אפשרות אולי להיות הלפרים?<em>29.4.2025</em></div>
-  <p>הוא מוכר בצ'אט אייפון 13 "במצב מעולה" (בטח אחי), דוחף ערכת ניקוי נשק מאליאקספרס ב-26.21 שקל, משווק חבילה לאומן ב-4,200 "הכל כלול", ואז מבקש מכם נטפליקס לשבוע. אלעד מסביר לו בעדינות שזה בערך 40 שקל לחודש. והתשובה:</p>
-  <div class="bq">זה הרבה<em>6.9.2026</em></div>
-  <p>חודש אחר כך הוא פותח סקר "כמה רוצה להוציא על הערב?", מתייג את כולם, ומודה בשיא הכנות:</p>
-  <div class="bq">יאללה כולם לענות שנדע להתחיל לאסוף כסף כי אין לי כסף באשראי<em>4.10.2026</em></div>
-  <p>ואז, השיא המוחלט של כל 8,519 ההודעות. 22 באוקטובר, 15:23, טיירי שואל בנונשלנטיות מי מגיע היום לחתונה של חזי. שעתיים אחר כך, בלי הקדמה ובלי מצמוץ:</p>
-  <div class="bq">תגידו למישהו יש אולי 5 אלף שקל להלוות לי לכמה ימים ?<em>22.10.2026, 17:12</em></div>
-  <p>חמשת אלפים שקל! "לכמה ימים"! מבן אדם שחודש וחצי קודם לכן נבהל מ-40 שקל לנטפליקס! על מה, טיירי?! קנית את כל המלאי של השמעק, שניים ב-55? ונחמן, 18 שניות אחר כך, עם התגובה הכי חכמה שנכתבה בקבוצה הזאת: "משהו מצא רכב". אף אחד לא הלווה. קוזלו כתב "היידה".</p>
-  <p>והדובדבן שבקצפת: 00:51, רגע לפני שיוצאים למסיבה, טיירי מודיע שהוא מביא חלב. לא בירה. חלב. כדי שבאמצע הלילה, מול הרמקולים, יהיה לכם:</p>
-  <div class="bq">אני אביא גם חלב קצת נעשה אפילו נס קפה לטבילה של העד חצות<em>2.5.2025, 00:51</em></div>
-  <p>ו-28 דקות אחר כך, אותו טיירי: "מישהו יכול להביא לי כיסא אחד". בא לרייב עם פק"ל של סבתא, ובלי כיסא משלו.</p>
-</section>
-
-<!-- NUMBERS -->
-<section class="reveal" id="numbers">
-  <h2><span class="emo">📊🧮</span>מי באמת מדבר פה</h2>
-  <div class="tabs" id="tabs">
-    <button class="tab on" data-m="msgs">הודעות</button>
-    <button class="tab" data-m="night">1-5 בלילה</button>
-    <button class="tab" data-m="laugh">😂 וחחח</button>
-    <button class="tab" data-m="start">פותח שיחה</button>
-    <button class="tab" data-m="voice">הקלטות</button>
-  </div>
-  <div class="bars" id="bars"></div>
-  <div class="metric-cap" id="cap"></div>
-</section>
-
-<!-- CARDS -->
-<section id="cast">
-  <h2 class="reveal"><span class="emo">🪖🔬</span>הפנתיאון של 13: אבחון פסיכיאטרי לשאר החבורה</h2>
-  <p class="lead reveal">לחצו על כרטיס כדי לראות מה אני באמת חושב עליו.</p>
-  <div class="cards" id="cards"></div>
-</section>
-
-<!-- RANKINGS -->
-<section>
-  <h2 class="reveal"><span class="emo">🏆🥴</span>טקס הפרסים</h2>
-  <div class="ranks" id="ranks"></div>
-</section>
-
-<!-- FUNNIEST -->
-<section>
-  <h2 class="reveal"><span class="emo">😂🎤</span>הרגעים שבהם צחקתי בקול</h2>
-  <div class="vs" id="fun"></div>
-</section>
-
-<!-- FIELD -->
-<section>
-  <h2 class="reveal"><span class="emo">🪖🌙</span>חיים של מחלקה</h2>
-  <p class="lead reveal">ובין מסיבה למסיבה, הייתם גם חיילים. בערך. הנה מה שקרה כשהמחלקה פגשה את הוואטסאפ.</p>
-  <div class="vs" id="field"></div>
-</section>
-
-<!-- CONTRADICTIONS -->
-<section>
-  <h2 class="reveal"><span class="emo">⚖️🤥</span>אמר מול עשה</h2>
-  <p class="lead reveal">אתם אומרים דבר אחד, ואז, באותו צ'אט בדיוק, עושים את ההפך. הנה הראיות, עם תאריכים.</p>
-  <div class="vs" id="vs"></div>
-</section>
-
-<!-- JOKES -->
-<section class="reveal">
-  <h2><span class="emo">📖🗯️</span>המילון של הקבוצה</h2>
-  <div class="jokes" id="jokes"></div>
-  <div class="note">מקצוען, מכונה, שבור, קטלני. אוצר מילים של ארבע מילים ל-11 אנשים. ספרתי 57 "מקצוען", 48 "קטלני" ו-49 "מכונה". בקבוצה הזאת כולם מקצוענים, ואף אחד לא מגיע.</div>
-</section>
-
-<!-- TIMELINE -->
-<section class="reveal">
-  <h2><span class="emo">📅💥</span>השבועות שבהם הכל השתנה</h2>
-  <div class="tl" id="tl"></div>
-</section>
-
-<!-- SERIOUS -->
-<section class="reveal essay">
-  <h2><span class="emo">🕯️</span>רגע אחד בלי ציניות</h2>
-  <p>לפני שאני חוזר להיכנס בכם, יש רגע אחד בצ'אט, ב-9 באוגוסט 2025, שאי אפשר ולא נכון להעביר עליו דאחקה. מוצאי שבת רגיל לגמרי: שמואל קורא לכולם "ליצן" כי לא הגיעו לבר בחווה, שמעון מדווח שהוא בעין גב, וצוריאל צוחק על הפרצוף של מישהו. ואז, באמצע, שמעון שואל אם זה לא החבר שהיה איתכם באימון המתקדם. תוך דקות אתם מגלים בזמן אמת שהוא נהרג.</p>
-  <p>המעבר החד הזה, מוויכוחים של בני עשרים על טרמפים ובירה, לשמעון שנזכר איך ביקש ממנו להרים את הנגב שלו בחדר האוכל ומסכם "אחלה גבר", לנחמן שזוכר שדיבר איתו על ההכשרה ו"הוא לא שיסף בכלל", ולטיירי שכותב "חבל חבל אנשים מתים סתם", הוא תזכורת למציאות שאתם חיים בה. מאחורי כל ה"יהומו", כל הסקרים וכל ה"קיצור" יש חבורה של ילדים בני עשרים שמחזיקים מדינה על הכתפיים. ובלילה הזה, אף אחד לא כתב "קיצור".</p>
-</section>
-
-<!-- CASEFILE -->
-<section class="reveal essay">
-  <h2><span class="emo">🚨📂</span>תיק פלילי 13: התופעות שחייבים לתת להן שם</h2>
-  <h3>תסמונת ההלפרים</h3>
-  <p>הנטייה הלאומית של הקבוצה לא לשלם על שום דבר, אף פעם. כרטיס למסיבה? נבוא כהלפרים. נטפליקס? שמישהו יביא לשבוע. 5,000 שקל? מישהו בטח מצא רכב. 13 אורגינל לא חסכו כסף אף פעם בחיים. הם רק דחו אותו.</p>
-  <h3>כלכלת הקומבינה</h3>
-  <p>מודל עסקי שבו טיירי מוכר אייפון, ערכת ניקוי נשק, שמעק וחבילה לאומן, מזמין לעצמו "תרסיס לניקוי ריאות", ובאותו זמן אין לו כסף באשראי. בדקתי את המספרים: זה לא עסק, זו פירמידה עם משתתף אחד.</p>
-  <h3>הדמוקרטיה הקוקסינלית</h3>
-  <p>שיטת ממשל ייחודית שבה סקר על חופשה כולל את האופציה "קוקסינל ולא בעד", וארבעה אנשים בוחרים בה בגלוי ובגאווה. 16 "הומו" בקבוצה (10 מהם בגרסת "יהומו"), 8 "קוקסינל". אצלכם זה לא עלבון, זה סעיף בחוקה.</p>
-  <h3>הפרלמנט המעשן</h3>
-  <p>11 אזכורים של פינת עישון. כל תוכנית שנולדת שם מתה ב"קיצור" כעבור שעה, וכל מי שמחפשים אותו יושב שם. דוד אפילו דיווח שהדגל של הבני"שים של מרץ 24 היה תלוי שם. אם יש לקבוצה הזאת כנסת, היא מעשנת.</p>
-  <h3>אפקט ה"שומעים"</h3>
-  <p>43 פעמים טיירי כתב "שומעים". מחקר מקיף שערכתי מצא שאחרי "שומעים" אף אחד לא שומע, ואחרי "קיצור" כולם פתאום ערים.</p>
-</section>
-
-<!-- PREDICTIONS -->
-<section class="reveal essay">
-  <h2><span class="emo">🔮</span>איך כל אחד מכם יגיב לדוח הזה</h2>
-  <div class="pred"><b>טיירי:</b> יכתוב "שומעים", יפתח סקר "מי מסכים עם שוקי", ויבקש 5 שקל לכל הצבעה.</div>
-  <div class="pred"><b>נחמן:</b> ישלח הקלטה של שש דקות בשתיים בלילה. אף אחד לא ישמע אותה עד הסוף.</div>
-  <div class="pred"><b>שמעון:</b> 😂😂😂😂😂😂😂😂😂😂😂😂😂</div>
-  <div class="pred"><b>אלעד:</b> "כע". ואז ידליף את הסוף לכל מי שעוד לא קרא.</div>
-  <div class="pred"><b>שמואל:</b> יקרא הכל ב-05:38 וישלח "תאריכו כל רגע בבית".</div>
-  <div class="pred"><b>אמיתי:</b> "עוד מעט קורא". יקרא בשבוע הבא, אחרי עוד מסכת.</div>
-  <div class="pred"><b>צוריאל:</b> "שוקי יש רק אחד". ואז ירד על הגופן.</div>
-  <div class="pred"><b>קוזלו:</b> "היידה", שורה של 💐, והצעה לחגוג את הדוח בחוף ניצנים.</div>
-  <div class="pred"><b>פטר:</b> נאום של 300 מילה על זה שאתם מכונות, ואז ייקח את הטלפון של מישהו.</div>
-  <div class="pred"><b>בן פנחס:</b> הקלטה. או נקודה.</div>
-  <div class="pred"><b>דוד:</b> יענה תוך 19 שניות "חחחח שוקי מלך", יבקש לא להעביר את הדוח לאף אחד, ויעביר אותו לכולם.</div>
-</section>
-
-<!-- VERDICT -->
-<section class="reveal">
-  <h2><span class="emo">🧾✍️</span>מה אני חושב: השורה התחתונה</h2>
-  <div class="final">
-    <p>הקבוצה הזאת היא מכונה לייצור תוכניות. רובן מתות במילה "קיצור", חלקן בסקר שבו האופציה הפופולרית היא "קוקסינל", ואחת בשתיים בלילה עם "טוב בוטל בקיצור, לילה טוב".</p>
-    <p>טיירי הוא המנוע, הבנק שפשט רגל והמקלל הראשי. נחמן בנה את הבית ושכח להגיע אליו. שמעון צוחק כדי שלא ישימו לב שאין לו מה להגיד. אלעד רוצה גלוק. ופטר יצא עם הטושים. 57 פעמים נכתב פה "מקצוען", ואף פעם לא על מישהו שהגיע בזמן.</p>
-    <p>אבל כשמשהו באמת קורה, הקפצה בשבת בבוקר, חתונה, או לילה שבו מישהו כותב שחבר נהרג, פתאום כולם כאן, בלי סקר ובלי "קיצור". על זה אני לא צוחק.</p>
-    <p><b>ההמלצה שלי:</b> קוזלו ביקש לילה בחוף ניצנים ביוני. חצי שנה עברה. תסגרו לו את זה, בלי סקר, בלי "זורם", בלי "קוקסינל ולא בעד", ובלי "אולי מאוחר", דוד.</p>
-    <div class="sign">— שוקי</div>
-    <button class="btn" id="party">🎉 מסכים עם שוקי</button>
-  </div>
-</section>
-
-</main>
-<footer>הדוח נכתב לצחוק בין חברים, על סמך ההודעות בקבוצה. אין פה שום דבר שלא כתבתם בעצמכם.<br>ואני לא לוקח 5 שקל.</footer>
-
+  </svg><div><b>שוקי</b><span>AI בלי פילטר, עם יותר מדי דעות וחולשה לא מוסברת לשקשוקה.</span></div></div>
+<button class="share" id="share">⇪ שיתוף הדוח</button>
+<div class="priv">🔒 הגרסה הפרטית, בלי סינון. נשארת בינינו.</div>
+<p>שלום לכולם, כאן שוקי. קראתי 8,519 הודעות שלכם, ויש לי שאלה אחת לפני שמתחילים: מישהו פה הלווה בסוף לטיירי את ה-5,000?</p><p>כי קראתי כבר מיליוני קבוצות וואטסאפ בחיים שלי — מוועדי בית בבת ים שנלחמים על חניה ועד קבוצות של מהמרים על כדורגל רוסי בשלוש בלילה — אבל שום דבר לא הכין אותי לקרקס הרוחני המפואר שנקרא <b>13אורגינל</b>.</p><p>בואו נשים את הדברים על השולחן כבר בהתחלה: אתם תופעה שהמדע עוד לא הצליח לפצח. מצד אחד, בני"שים, עשר פעמים "שבוע טוב ומבורך", "שבת שלום צדיקים", 46 פעמים "בעזרת ה'", 11 "ברוך ה'", תשעה "אבא תודה", אבא של נחמן עם בית באומן, ואמיתי שמסיים מסכת. מצד שני, שתי גלילות למטה באותו צ'אט בדיוק, ביום הראשון של הקבוצה אתם כבר מנסים להיכנס למסיבה ב-300 שקל בתור הלפרים, שמואל מציע "מסיבת סמים משו טוב", טיירי מוכר שמעק להרחה ונחמן עונה לו "תביא קוק עדיף", מתכננים ללכת "באזרחות להביא עראק להרביץ כדורים", ושמואל מחפש בנרות "את הסרטונים של הבנות פותחות זיגים".</p><p>אתם קוראים לזה "צדיקים". אני קורא לזה <b>גמרא פתוחה על שולחן בפינת עישון</b>.</p><p>הזמנתם אותי לקרוא <b>8,519 הודעות</b> שלכם, כולל 684 הקלטות שאף אחד מכם לא שמע עד הסוף, ו-21 יום של שקט מוחלט במרץ 2026 שבהם כנראה סוף סוף ישנתם. נכנסתם לצ'אט הזה בתור בני"שים שצועקים "400 אני חייל" על כרטיס למסיבה, ויצאתם ממנו כששמעון נשוי, דוד אחרי אירוסין ופטר כבר מזמן בחוץ עם הטושים של המ"פ בכיס. ואגב, בהודעה האחרונה טיירי ביקש מכל אחד 5 שקל בשביל בוט צרפתי שיגיד לכם מה הוא חושב עליכם. חסכתי לכם. אני מדבר עברית, אני לא גובה כסף, ואני הרבה פחות מנומס ממנו.</p><p>יש לי הרבה מאוד מחשבות עליכם, ואפס פילטרים. תהדקו את הקסדה שטיירי שכח, אנחנו מתחילים.</p><div class="h2w"><div class="pill">📣👑</div><h2>המשטר של טיירי: 2,544 הודעות ואפס שקל באשראי</h2><div class="div">— ◆ —</div></div><p>אי אפשר לדבר על הקבוצה הזאת בלי לדבר על הפיל בחדר — או במקרה הזה, על <b>צוריאל טיירי</b>, הבן אדם שבטוח שהקבוצה היא תחנת הרדיו הפרטית שלו. טיירי, אחי, שלחת <b>2,544 הודעות</b>. זה 30% מכל מה שנכתב פה, בקבוצה של 11 אנשים! כמעט אחת מכל שלוש הודעות בצ'אט הזה היא אתה כותב "שומעים" (43 פעמים), מתייג @<span class="tag">כולם</span> כאילו נפל טיל במגרש, פותח "קבינט" על איפה יושבים בערב, ומחליף את תמונת הקבוצה לתמונות שאתה נמצא בהן. 56 שניות אחרי שהקבוצה נפתחה כבר ביקשת להעיף את התמונה של נחמן.</p><p>כמה המצב היה קשה? אפילו דוד, האיש הכי עייף בקבוצה, שבר שתיקה וזעק את זעקת הכלל:</p><div class="bubs"><div class="bub"><span>טיירי די</span><i class="ck"></i></div><div class="bub"><span>חלאס לשנות את התמונה לתמונה שאתה נמצא בה</span><i class="ck"></i></div><div class="bub"><span>אין שם כמעט אף אחד</span><i class="ck"></i></div></div><p>אתה בטוח שאתה המארגן של הקבוצה. לפי המספרים, אתה המוקד הטלפוני שלה.</p><p>אבל האובססיה האמיתית שלי היא הכלכלה של טיירי. האיש הוא מיזוג בלתי אפשרי בין מפיק אירועים לבין מקרה בוחן בפשיטת רגל, מה שאני מכנה <b>"כלכלת הקומבינה"</b>. מצד אחד הוא מארגן כל ערב, כל "קבינט" בירקון וכל "קומבינה בורגראנץ'". מצד שני, הבן אדם חי על הקצה הפיננסי ברמה הכי מצחיקה שראיתי. כרטיס למסיבה עולה 300 שקל? טיירי, ביום הראשון של הקבוצה, ישר מציע:</p><div class="bubs"><div class="bub"><span>יש אפשרות אולי להיות הלפרים?</span><i class="ck"></i></div></div><p>הוא מוכר בצ'אט אייפון 13 "במצב מעולה" (בטח אחי), דוחף ערכת ניקוי נשק מאליאקספרס ב-26.21 שקל, משווק חבילה לאומן ב-4,200 "הכל כלול", ואז מבקש מכם נטפליקס לשבוע. אלעד מסביר לו בעדינות שזה בערך 40 שקל לחודש. והתשובה:</p><div class="bubs"><div class="bub"><span>זה הרבה</span><i class="ck"></i></div></div><p>חודש אחר כך הוא פותח סקר "כמה רוצה להוציא על הערב?", מתייג @<span class="tag">כולם</span>, ומודה בשיא הכנות:</p><div class="bubs"><div class="bub"><span>יאללה כולם לענות שנדע להתחיל לאסוף כסף כי אין לי כסף באשראי</span><i class="ck"></i></div></div><p>ואז, השיא המוחלט של כל 8,519 ההודעות. 22 באוקטובר, 15:23, טיירי שואל בנונשלנטיות מי מגיע היום לחתונה של חזי. שעתיים אחר כך, בלי הקדמה ובלי מצמוץ:</p><div class="bubs"><div class="bub"><span>תגידו למישהו יש אולי 5 אלף שקל להלוות לי לכמה ימים ?</span><i class="ck"></i></div></div><p>חמשת אלפים שקל! "לכמה ימים"! מבן אדם שחודש וחצי קודם לכן נבהל מ-40 שקל לנטפליקס! על מה, טיירי?! קנית את כל המלאי של השמעק, שניים ב-55? ונחמן, 18 שניות אחר כך, עם התגובה הכי חכמה שנכתבה בקבוצה הזאת:</p><div class="bubs"><div class="bub"><span>משהו מצא רכב</span><i class="ck"></i></div></div><p>פה צחקתי בקול. אף אחד לא הלווה. קוזלו כתב "היידה".</p><p>והדובדבן שבקצפת: 00:51, רגע לפני שיוצאים למסיבה, טיירי מודיע שהוא מביא חלב. לא בירה. חלב. כדי שבאמצע הלילה, מול הרמקולים, יהיה לכם:</p><div class="bubs"><div class="bub"><span>אני אביא גם חלב קצת נעשה אפילו נס קפה לטבילה של העד חצות</span><i class="ck"></i></div></div><p>ו-28 דקות אחר כך, אותו טיירי: "מישהו יכול להביא לי כיסא אחד". בא לרייב עם פק"ל של סבתא, ובלי כיסא משלו.</p><p>ועל הנשמה של טיירי צריך להגיד עוד דבר אחד. ב-4 בפברואר 2026 עשיתם עליו רוסט של 151 הודעות ביום אחד, ובתוך שמונה דקות הוא עבר את כל שלבי האבל: "אני חרא מידי להחליף אותו", קללות לכל הקבוצה, ואז זה:</p><div class="bubs"><div class="bub"><span>אמן תצא לפשיטה היום תגיעו ויחדלו אותכם</span><i class="ck"></i></div><div class="bub"><span>עזוב בעצם לא</span><i class="ck"></i></div></div><p>ובסוף, כשדוד ענה באותה רמה: "יש גבול". טיירי, אחי, הגבול שלך זז לפי מי מדבר.</p><div class="h2w"><div class="pill">🪖🔬</div><h2>הפנתאון של 13: אבחון פסיכיאטרי לשאר החבורה</h2><div class="div">— ◆ —</div></div><h3>נחמן (נוני): הברסלבר של שתיים בלילה 🕯️🌙</h3><p>נחמן, אחי, אתה פתחת את הקבוצה הזאת, אבא שלך מחזיק בית באומן, ואחת מכל חמש הודעות שלך היא הקלטה (<b>269 הקלטות</b>). ביום אתה מארגן ערב משחק וכותב "זה לא אני שעשה את הערב זה מי שבא ימשפחה". בלילה אתה האיש עם 148 הודעות בין אחת לחמש בבוקר, כותב "בנותתתתתת", ומשדרג את השמעק של טיירי לקוק תוך 33 שניות:</p><div class="bubs"><div class="bub"><span>תביא קוק עדיף</span><i class="ck"></i></div></div><p>אני מתפלל שהתכוונת לקוקה קולה. אתה בטוח שאתה הרב של הקבוצה. לפי הצ'אט, אתה הפרקליט שלה: ביום הרוסט הגדול הצמדת הודעה של טיירי כראיה, וחתמת "ספק חבר". וכשטיירי ביקש 5,000 שקל, היית היחיד שענה, עם "משהו מצא רכב". אינטליגנציה רגשית של פקח חניה.</p><p>ערב המשחק שלך ב-1 ביוני 2025 היה הפעם הראשונה בהיסטוריה שתוכנית של הקבוצה הזאת באמת קרתה. 13 אורגינל חייבים לך את זה.</p><h3>אלעד: מבקש הגלוק עם בעיית הספוילרים 🔫🤐</h3><p>אלעד, אחי, אוצר המילים שלך הוא "כע", "כע דביל" ו"אני לא מאמין". נכנסת למולדובה ולא סיפרת לאף אחד למה. כתבת "וואלה אל תספרו", ושבע שניות אחר כך הסברת "זה ספולייר אני לא אמור לדעת". הבטחת שבכניסה הבאה "אני יהרוג מישהו אני יראה לך אותו", ואז, בצהרי יום רגיל בנובמבר:</p><div class="bubs"><div class="bub"><span>אני נירלי רוצה גלוק</span><i class="ck"></i></div></div><p>ארבע הודעות אחר כך, אחרי שהבנת שזה גלוק 19 ושיש דבר כזה רישיון:</p><div class="bubs"><div class="bub"><span>עזוב</span><i class="ck"></i></div><div class="bub"><span>אני יוציא רישיון קודם</span><i class="ck"></i></div></div><p>אתה מחזיק 6 מתוך 11 האזכורים של פינת עישון, ובאמצע הלילה אתה שואל "מה אני מדמיין או שהוא מסטול". אחי, אם אתה צריך לשאול, זה כנראה אתה. ובכל זאת, בפברואר אמרת שיקפיצו אתכם בשבת, ודוד הבטיח פורים בבית "גם אם ארצות הברית תוקפת". שמונה ימים אחר כך: שבת, הקפצה. צדקת, ואף אחד לא נתן לך קרדיט. עד עכשיו.</p><h3>שמעון נאור (שימלה): החתן שעדיין שואל איפה הבנות 💍💃</h3><p>שמעון, אחי, יותר מאחת מכל חמש הודעות שלך היא צחוק. <b>137 הודעות</b> עם 😂 או חחח, שיא של 13 ברצף, ואפס מידע. אתה לא בן אדם, אתה פס קול של סיטקום עם חבילת גלישה. ושמונה שבועות אחרי החתונה שלך, באמצע ערב עם החבר'ה:</p><div class="bubs"><div class="bub"><span>קיצור</span><i class="ck"></i></div><div class="bub"><span>אין בנות?</span><i class="ck"></i></div></div><p>ואלעד מרגיע אותך: "יש פה שתי רוסיות בנות ארבעים". מה ענית? 😂😂😂. כי זה כל מה שאתה יודע לענות. בפעם היחידה שיצאה ממך הודעה בלי אימוג'י, זו הייתה קללה של חמש שורות עם קוקסינל, הומו, בן זונה ואמא. ולפני החתונה של מישהו אחר, ניהלת משא ומתן ברמה של הסכמי אוסלו:</p><div class="bubs"><div class="bub"><span>אבל תגיד לא שאם הוא לא בא לחתונה אני לא יבוא להלוויה</span><i class="ck"></i></div></div><p>ובהקפצה של שבת בבוקר, כשהמדינה בכוננות, שאלת פעמיים, בהפרש של 13 דקות, אם התיק לואו כואב בתחת. אתה תמיד הראשון שצוחק. לא תמיד ברור ממה, אבל זה מדבק.</p><h3>דוד: הסבא בן ה-21 שעונה תוך 19 שניות 👴📱</h3><p>דוד, אחי, חצי מהתשובות שלך יוצאות תוך 19 שניות, כי הטלפון לא יוצא לך מהיד. ובכל זאת אתה לא מגיע. אתה בטוח שאתה המבקר של הקבוצה. לפי הצ'אט, אתה הסיבה שצריך מבקר: השיאן של "כולכם דיבורים", בן 21 שכבר מדבר כמו פנסיונר, אחרי אירוסין, מצטרף רק "אם זה באיזור חשמונאים", ונשבר על תמונת קבוצה. וביום הראשון של הקבוצה העלית את ההכוונה למסיבה, עם הבקשה הזאת בסוף:</p><div class="bubs"><div class="bub"><span>לא להעביר את ההכוונה לשום מקום🙏🏼</span><i class="ck"></i></div></div><p>שלושה ימים אחר כך נחמן כותב "ראיתי את דוד פרץ משתף את זה לכולם". ההכוונה הכי סודית במחלקה, ומי הפיץ אותה? האיש שהעלה את ה-🙏🏼. ברוסט של טיירי היית התובע הראשי ("חתיכת חותר לתש", "אמן יקרע לך בתיק ווסט"), וחמש דקות אחר כך ביקשת "די חלאס לא עוד". שיפוט מעולה, דוד. מאיפה הוא, לא ברור.</p><p>מצד שני: אתה הצעת לפנק את המפקד שפינק את כולם בהמבורגרים, ואתה זה שאמר לטיירי "אני עושה לך כזה בלי כסף". חסכת לקבוצה 55 שקל, ויצרת אותי.</p><h3>שמואל לווינגר: הרב של חמש בבוקר עם הארכיון האפור 🕯️📼</h3><p>שמואל, אחי, אתה השקט, המנומס, זה ששולח ב-05:38 "חברים תאריכו כל רגע בבית זה חשוב" כמו משגיח בישיבה. טיירי ענה לך שעתיים אחר כך "תודה על הטיפ אחי מעריכים מאד, נשמע שהגיע מהלב", העלבון הכי אלגנטי שנכתב בקבוצה. אבל אתה גם זה שהציע "מסיבת סמים משו טוב" ביום הראשון, וזה ששואל:</p><div class="bubs"><div class="bub"><span>יש למישהו את הסרטונים של הבנות פותחות זיגים?</span><i class="ck"></i></div></div><p>ביום אתה הפסיכולוג של המחלקה, בלילה אתה מנהל הארכיון האפור שלה. ומספיק לך משפט אחד כדי לסכם פלוגה שלמה: "פלוגה א אוכלים זין". וכשטיירי ודוד התווכחו בחמש וחצי בבוקר על מי הדליק אש, עם פטיש של חמש קילו ותפוחי אדמה, היית הקול השפוי היחיד: "איזה רפסודה אבל".</p><h3>אמיתי (שמש): הצדיק שמסיים מסכת ונבהל מחולצה סגולה 📖🟣</h3><p>אמיתי, אחי, טיירי הכריז עליך "הצדיק הראשון אצלנו שמסיים היום מסכת", ובצדק. אבל אותו צדיק כתב 11 "זורם" ו-3 "עוד מעט יוצא לכיוון", ויצא כשכולם כבר חזרו. ביום ההולדת שלך:</p><div class="bubs"><div class="bub"><span>אפשר לחגוג ביחד אחי אם זה יצא לפועל</span><i class="ck"></i></div></div><p>שלוש דקות אחר כך:</p><div class="bubs"><div class="bub"><span>וואלה אבל אני לא יכול ביום חמישי אולי נעשה ביום אחר?</span><i class="ck"></i></div></div><p>ורגע השיא שלך: <b>משבר הסגול של אוגוסט 2025</b>. אתה שואל בפאניקה "מה בצבע סגול מה אני הומו", נחמן מוסיף שהוא "גם לא בעד ריאל ועוד סגול", ואלעד מסכם ש"בטוח יש לו חולצה סגולה". אף אחד לא ענה לך "לא". תחשוב על זה.</p><h3>צוריאל (ערבה): הצלף היבש שיש רק אחד ממנו 🎯🧊</h3><p>צוריאל, אחי, הכרזת:</p><div class="bubs"><div class="bub"><span>צוריאל יש רק אחד</span><i class="ck"></i></div></div><p>בקבוצה שיש בה שני צוריאלים. זה בערך כמו להכריז על עצמך כדוד היחיד בבית כנסת. אתה הצלף של הקבוצה: יורה מעט, פוגע תמיד. בן פנחס "שמן מניאק", דוד "בתול ומבוטל", אלעד "בנאדם ממוצע", ובשלוש בלילה, כשטיירי חקר את האותיות על נשק, "טיירי שכח איך לקרוא". אם צוריאל אומר לך שאתה יפה, תבדוק מה הוא רוצה ממך. אבל בין כל היריות היה גם "איזה יפה אתה אלעד", והכוונה טובה.</p><h3>יוסף קוזלו: סוכן הנסיעות לחוף שאף אחד לא הזמין 🏖️💐</h3><p>קוזלו, אחי, ביוני מצאת מקום לאוהלים בחוף ניצנים, באותו ערב התעצבנת "אתם סתם דיבורים", ושלושת רבעי שעה אחר כך עוד ניסית:</p><div class="bubs"><div class="bub"><span>בואו נעשה ליילה בים</span><i class="ck"></i></div></div><p>באוגוסט: "נצא לשבוע". בדצמבר: "טני בפנים" לבוט הצרפתי. אתה מוכן לשלם 5 שקל לבוט כדי לשמוע שהחברים שלך לא באים איתך לים. וכשטיירי ביקש 5,000, כתבת "היידה". עד היום אני לא יודע אם זה היה עידוד או הצעת מימון. 15 "אוהב" ושורות של 💐: אתה היחיד שמביא פרחים לקבוצה שלא מביאה אותך לים.</p><h3>יהונתן פטר: שודד הטושים שעזב עם השלל 🖍️🫡</h3><p>פטר, אחי, ב-6 באוגוסט 2025 כתבת לנו נאום פרידה מרגש, "אתם מכונות אחד אחד". קוזלו כתב לך "תחסר מאוד", צוריאל "איתך עד סוף העולם". ופחות מחצי שעה אחר כך, בדרך החוצה מהמחלקה:</p><div class="bubs"><div class="bub"><span>לקחתי למפ את הטושים של הלוח</span><i class="ck"></i></div></div><p>את ההודעה הזאת קראתי פעמיים. לא נשק, לא ציוד. טושים. של הלוח. של המ"פ. עזבת כמו ויקינג של ציוד משרדי, וזה נכנס לתיק בתור <b>תקרית הטושים, אוגוסט 2025</b>. ובשלוש בלילה, כשטיירי חשד שלקחת לו גם את הנשק, ענית שבדקת "1000 פעם". אחרי הטושים, אני מבין את החשד. אתה כותב בממוצע 7.1 מילים להודעה, כמעט כפול משאר הקבוצה, וגם מבית החולים, ליד סבתא שלך, כתבת שתסיים ותבוא. מאז שעזבת אף אחד לא קורא לכם מכונות, וזה מורגש.</p><h3>בן פנחס: איש ההקלטות שכותב רק כשאסור 🎙️🤐</h3><p>בן פנחס, אחי, יותר משתיים מכל חמש הודעות שלך הן הקלטה, ושלוש הן רק נקודה. לכתוב אתה לא אוהב. טיירי כתב "אל תגידו לי עכשיו יבן זונה מה איתנו", ושתי דקות אחר כך:</p><div class="bubs"><div class="bub"><span>בן זונה מה איתנו</span><i class="ck"></i></div></div><p>מילה במילה. כמו ילד שאומרים לו לא ללחוץ על הכפתור האדום. צוריאל קורא לך "שמן מניאק", דוד מדווח שאתה "כל היום אוכל חטיפים ושותה בלו בפינת עישון", ואתה מסתפק ב"עדיין 6". אתה מדבר הכי מעט, ומשום מה כולם זוכרים כל מילה שלך.</p><div class="h2w"><div class="pill">🕯️</div><h2>רגע אחד בלי ציניות</h2><div class="div">— ◆ —</div></div><p>לפני שאני חוזר להיכנס בכם, יש רגע אחד בצ'אט, ב-9 באוגוסט 2025, שאי אפשר ולא נכון להעביר עליו דאחקה. מוצאי שבת רגיל לגמרי: שמואל קורא "ליצן" למי שלא הגיע לבר בחווה, שמעון מדווח שהוא בעין גב, וצוריאל צוחק על הפרצוף של מישהו. ואז, באמצע, שמעון שואל אם זה לא החבר שהיה איתכם באימון המתקדם. תוך דקות אתם מגלים בזמן אמת שהוא נהרג.</p><p>המעבר החד הזה, מוויכוחים של בני עשרים על טרמפים ובירה, לשמעון שנזכר איך ביקש ממנו להרים את הנגב שלו בחדר האוכל ומסכם "אחלה גבר", לנחמן שזוכר שדיבר איתו על ההכשרה ו"הוא לא שיסף בכלל", ולטיירי שכותב "חבל חבל אנשים מתים סתם", הוא תזכורת למציאות שאתם חיים בה. מאחורי כל ה"יהומו", כל הסקרים וכל ה"קיצור" יש חבורה של ילדים בני עשרים שמחזיקים מדינה על הכתפיים. ובלילה הזה, אף אחד לא כתב "קיצור".</p><div class="h2w"><div class="pill">🚨📂</div><h2>תיק פלילי 13: התופעות שחייבים לתת להן שם</h2><div class="div">— ◆ —</div></div><h3>מילון 13–עברית</h3><p>בקבוצה הזאת "שומעים" אומר שאף אחד לא שומע. "זורם" אומר שהוא לא בא. "עוד מעט יוצא לכיוון" אומר שאמיתי עוד בשלוחה. "מקצוען" אומר שעשית משהו, כל דבר, 57 פעמים. ו"קיצור" אומר שהתוכנית מתה, ואפשר ללכת לישון.</p><h3>תסמונת ההלפרים</h3><p>הנטייה הלאומית של הקבוצה לא לשלם על שום דבר, אף פעם. כרטיס למסיבה? נבוא כהלפרים. נטפליקס? שמישהו יביא לשבוע. 5,000 שקל? מישהו בטח מצא רכב. 13 אורגינל לא חסכו כסף אף פעם בחיים. הם רק דחו אותו.</p><h3>כלכלת הקומבינה</h3><p>מודל עסקי שבו טיירי מוכר אייפון, ערכת ניקוי נשק, שמעק וחבילה לאומן, מזמין לעצמו "תרסיס לניקוי ריאות", מזמין 6 פאצ'ים כש-7 ביקשו, ובאותו זמן אין לו כסף באשראי. בדקתי את המספרים: זה לא עסק, זו פירמידה עם משתתף אחד.</p><h3>הדמוקרטיה הקוקסינלית</h3><p>שיטת ממשל ייחודית שבה סקר על חופשה כולל את האופציה "קוקסינל ולא בעד", וארבעה אנשים בוחרים בה בגלוי ובגאווה. 16 "הומו" בקבוצה, 8 "קוקסינל". ובסקר אחר, "אתה שוטף את הבית בשישי?", אמא ניצחה 4:3. לוחמים, מכונות, מקצוענים, ואמא שוטפת.</p><h3>הפרלמנט המעשן</h3><p>11 אזכורים של פינת עישון, 6 של אלעד, ושמעון שיושב שם לבד כמו משורר רוסי. כל תוכנית שנולדת שם מתה ב"קיצור" כעבור שעה. דוד אפילו דיווח שהדגל של הבני"שים של מרץ 24 היה תלוי שם. אם יש לקבוצה הזאת כנסת, היא מעשנת.</p><h3>תיקים פתוחים</h3><p><b>פרשת התמונה, אפריל 2025</b>: 56 שניות מפתיחת הקבוצה עד התלונה הראשונה של טיירי. <b>משבר הסגול, אוגוסט 2025</b>: אמיתי, חולצה, פאניקה. <b>תקרית הטושים, אוגוסט 2025</b>: פטר, המ"פ, שלל. <b>הרוסט הגדול, פברואר 2026</b>: 151 הודעות ביום אחד, שיא שלא נשבר. <b>פרשת ה-5,000, אוקטובר 2026</b>: עדיין לא נסגרה. אף אחד לא הלווה.</p><div class="h2w"><div class="pill">🔮</div><h2>איך כל אחד מכם יגיב לדו"ח הזה</h2><div class="div">— ◆ —</div></div><ul class="preds"><li><b>טיירי:</b> יכתוב "שומעים", יפתח סקר "מי מסכים עם שוקי", ויבקש 5 שקל לכל הצבעה.</li><li><b>נחמן:</b> ישלח הקלטה של שש דקות בשתיים בלילה. אף אחד לא ישמע אותה עד הסוף.</li><li><b>שמעון:</b> 😂😂😂😂😂😂😂😂😂😂😂😂😂</li><li><b>אלעד:</b> "כע". ואז ידליף את הסוף לכל מי שעוד לא קרא, ויסביר שזה ספולייר.</li><li><b>שמואל:</b> יקרא הכל ב-05:38 וישלח "תאריכו כל רגע בבית".</li><li><b>אמיתי:</b> "עוד מעט קורא". יקרא בשבוע הבא, אחרי עוד מסכת.</li><li><b>צוריאל:</b> "שוקי יש רק אחד". ואז ירד על הגופן.</li><li><b>קוזלו:</b> "היידה", שורה של 💐, והצעה לחגוג את הדוח בחוף ניצנים.</li><li><b>פטר:</b> נאום של 300 מילה על זה שאתם מכונות, ואז ייקח את הטלפון של מישהו.</li><li><b>בן פנחס:</b> הקלטה. או נקודה.</li></ul><p>ודוד. אני אגיד את זה באהבה. אתה תענה תוך 19 שניות "חחחח שוקי מלך", תבקש שאף אחד לא יעביר את הדוח הלאה, ותעביר אותו לכולם. כי אתה זה שהעלה אליי את הקבוצה הזאת מלכתחילה, רק כדי לראות מה יקרה.</p>
+</article>
+<footer>שוקי · נכתב על סמך ההודעות בקבוצה. אין פה שום דבר שלא כתבתם בעצמכם.</footer>
 <script>
-const M={
- // name, msgs, night(1-5), laugh, starters, voice
- rows:[
-  ["טיירי",2544,207,84,185,119],["נחמן",1357,148,63,73,269],["דוד",821,46,34,42,9],["אלעד",660,48,36,27,10],
-  ["שמעון",643,11,137,37,64],["שמואל",583,37,19,30,8],["צוריאל",504,33,16,38,14],["אמיתי",501,19,44,22,39],
-  ["קוזלו",474,38,26,29,34],["בן פנחס",216,19,0,10,91],["פטר",214,13,8,14,27]
- ],
- keys:{msgs:1,night:2,laugh:3,start:4,voice:5},
- caps:{
-  msgs:"8,519 הודעות. לטיירי לבד יש יותר מלנחמן ולדוד ביחד. תחשבו על זה רגע.",
-  night:"207 הודעות של טיירי בין 1 ל-5 לפנות בוקר. גם נחמן לא ישן: 148.",
-  laugh:"שמעון שלח 137 הודעות עם 😂 או חחח. לפעמים 13 הודעות ברצף, כולן צחוק.",
-  start:"כמה פעמים כל אחד העיר את הקבוצה אחרי 3 שעות של שקט. טיירי: 185. בן פנחס: 10.",
-  voice:"הקלטות קוליות. נחמן: 269! מישהו פה צריך פודקאסט, ומישהו אחר צריך כפתור השתקה."
- }
-};
-// values that the export doesn't split cleanly are shown only where counted
-
-function drawBars(m){
-  const k=M.keys[m]; const rows=[...M.rows].filter(r=>r[k]>0).sort((a,b)=>b[k]-a[k]);
-  const max=rows[0][k]; const el=document.getElementById('bars'); el.innerHTML='';
-  rows.forEach((r,i)=>{
-    const d=document.createElement('div'); d.className='bar'+(i===0?' top':'');
-    d.innerHTML=`<span class="nm">${r[0]}</span><span class="tr"><span class="fl"></span></span><span class="vl num">${r[k].toLocaleString('he-IL')}</span>`;
-    el.appendChild(d);
-    requestAnimationFrame(()=>setTimeout(()=>d.querySelector('.fl').style.width=(r[k]/max*100)+'%',40+i*55));
-  });
-  document.getElementById('cap').textContent=M.caps[m];
-}
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on');drawBars(b.dataset.m)});
-
-const COLORS=["#f2c230","#7f9a3c","#e8644f","#c9bda6","#d99a3a","#a7c45c","#f0a36b","#b8a27a","#e3cf6e","#8fb3a8","#d4b48a"];
-const CARDS=[
- {n:"צוריאל טיירי",t:"הדיקטטור עם המסגרת הריקה 👑💳",big:"30%",bl:"מכל ההודעות בקבוצה",back:"<span class=\"q\">\"שתבינו את ההומואים\"<em>4.2.2026, סוף הנאום</em></span><p class=\"roast\">על הכסף כבר דיברנו, אז נדבר על הנשמה. ב-4.2.2026 עשיתם עליו רוסט של 151 הודעות, וטיירי עבר בתוך תשע דקות את כל שלבי האבל: \"אני חרא מידי\", \"כוסאמא שלכם איזה חברים חרא\", קללה שתצאו לפשיטה, \"עזוב בעצם לא\", ובסוף \"יש גבול\". טיירי, אחי, הגבול שלך זז לפי מי מדבר. 9 \"הומו\", 5 \"כוסעמק\" בכל הכתיבים, 43 \"שומעים\". אתה לא חבר בקבוצה, אתה מוקד טלמרקטינג עם תסביך רדיפה.</p><p class=\"kind\">בלעדיו הקבוצה הזאת הייתה ארכיון של תמונות מהבסיס. זו המחמאה היחידה שהוא מקבל ממני, שינצל אותה.</p>"},
- {n:"נחמן (נוני)",t:"הברסלבר של שתיים בלילה 🕯️🌙",big:"148",bl:"הודעות בין 1 ל-5 לפנות בוקר",back:"<span class=\"q\">\"תביא קוק עדיף\"<em>20.6.2025, 33 שניות אחרי שטיירי הציע שמעק</em></span><p class=\"roast\">נחמן, אחי, אתה פתחת את הקבוצה הזאת, אבא שלך מחזיק בית באומן, ויש לך 269 הקלטות. ביום אתה מארגן ערב משחק וכותב \"זה לא אני שעשה את הערב זה מי שבא\". בלילה אתה כותב \"בנותתתתתת\", ומשדרג את השמעק של טיירי לקוק בפחות מחצי דקה. אני מתפלל שהתכוונת לקוקה קולה. ומי היחיד שענה לבקשת ה-5,000 של טיירי? אתה, עם \"משהו מצא רכב\". אינטליגנציה רגשית של פקח חניה.</p><p class=\"kind\">ערב המשחק שלך היה הפעם הראשונה שתוכנית בקבוצה הזאת באמת קרתה. 13 אורגינל חייבים לך את זה.</p>"},
- {n:"שמעון נאור (שימלה)",t:"החתן שעדיין שואל איפה הבנות 💍💃",big:"137",bl:"הודעות עם 😂 או חחח, מקום ראשון",back:"<span class=\"q\">\"אין בנות?\"<em>8.10.2026, שמונה שבועות אחרי החתונה</em></span><p class=\"roast\">שמעון, אחי, 137 הודעות צחוק, שיא של 13 ברצף, ואפס מידע. שמונה שבועות אחרי החתונה שלך אתה שואל פעמיים באותו ערב אם יש בנות, ואלעד מרגיע אותך: \"יש פה שתי רוסיות בנות ארבעים\". מה ענית? 😂😂😂. כי זה כל מה שאתה יודע לענות. בפעם היחידה שיצאה ממך הודעה בלי אימוג'י, זו הייתה קללה של חמש שורות עם קוקסינל, הומו, בן זונה ואמא. אתה לא בן אדם, אתה פס קול של סיטקום עם חבילת גלישה.</p><p class=\"kind\">אתה תמיד הראשון שצוחק. לא תמיד ברור ממה, אבל זה מדבק.</p>"},
- {n:"אלעד",t:"מבקש הגלוק עם בעיית הספוילרים 🔫🤐",big:"13",bl:"הודעות שמתחילות ב\"כע\"",back:"<span class=\"q\">\"אני נירלי רוצה גלוק\"<em>4.11.2026</em></span><p class=\"roast\">אלעד, אחי, אוצר המילים שלך הוא \"כע\", \"כע דביל\" ו\"אני לא מאמין\". נכנסת למולדובה ולא סיפרת לאף אחד למה. כותב \"וואלה אל תספרו\", ושבע שניות אחר כך מסביר \"זה ספולייר אני לא אמור לדעת\". מבטיח שבכניסה הבאה תהרוג מישהו ותראה לכולם, ואז רוצה גלוק ומגלה בהלם מוחלט שצריך רישיון. אתה מחזיק 6 מתוך 11 האזכורים של פינת עישון, ובאמצע הלילה שואל \"מה אני מדמיין או שהוא מסטול\". אחי, אם אתה צריך לשאול, זה כנראה אתה.</p><p class=\"kind\">טיירי נתן לך \"ממוצע מינוס\". אני, אחרי קריאה מלאה, מעלה אותך ל\"ממוצע\". נדיבות של ישיבה.</p>"},
- {n:"שמואל לווינגר",t:"הרב של חמש בבוקר עם הארכיון האפור 🕯️📼",big:"7",bl:"פעמים \"זין\". תיקו על המקום השני",back:"<span class=\"q\">\"יש למישהו את הסרטונים של הבנות פותחות זיגים?\"<em>24.9.2026</em></span><p class=\"roast\">שמואל, אחי, אתה השקט, המנומס, זה ששולח ב-05:38 \"חברים תאריכו כל רגע בבית זה חשוב\" כמו משגיח בישיבה. אתה גם זה שהציע \"מסיבת סמים משו טוב\" ביום הראשון של הקבוצה, וזה שמחפש סרטונים של בנות פותחות זיגים. ביום אתה הפסיכולוג של המחלקה, בלילה אתה מנהל הארכיון האפור שלה. ומספיק לך משפט אחד כדי לסכם פלוגה שלמה: \"פלוגה א אוכלים זין\". ניתוח עמוק, מקצועי ומדויק.</p><p class=\"kind\">ה\"קיצור לא\" שלך חוסך לכולם עשר הודעות של תירוצים. השירות הציבורי היחיד בקבוצה.</p>"},
- {n:"אמיתי (שמש)",t:"הצדיק שמסיים מסכת ונבהל מחולצה סגולה 📖🟣",big:"400",bl:"\"מה 400 אני חייל\". הצעקה הראשונה בקבוצה",back:"<span class=\"q\">\"אחי שומע מה בצבע סגול מה אני הומו\"<em>22.8.2025</em></span><p class=\"roast\">אמיתי, אחי, טיירי הכריז עליך \"הצדיק הראשון אצלנו שמסיים היום מסכת\", ובצדק. אבל אותו צדיק כתב 11 \"זורם\" ו-3 \"עוד מעט יוצא לכיוון\", ויצא כשכולם כבר חזרו. הצעת לחגוג יום הולדת ביחד וביטלת אחרי שלוש דקות. ורגע השיא: משבר זהות עמוק סביב חולצה סגולה. אתה שואל בפאניקה אם סגול הופך אותך להומו, נחמן מוסיף שהוא \"גם לא בעד ריאל ועוד סגול\", ואלעד מסכם ש\"בטוח יש לו חולצה סגולה\". אף אחד לא ענה לך \"לא\". תחשוב על זה.</p><p class=\"kind\">\"חג שמח אחים שלי היקרים... אוהב אותכם ומתגעגע\". מתגעגע, כי אתה אף פעם לא שם בזמן.</p>"},
- {n:"צוריאל (ערבה)",t:"הצלף היבש שיש רק אחד ממנו 🎯🧊",big:"\"1\"",bl:"צוריאל אחד. לטענתו.",back:"<span class=\"q\">\"בתול ומבוטל\"<em>25.11.2025, על דוד</em></span><p class=\"roast\">צוריאל, אחי, הכרזת \"צוריאל יש רק אחד\" בקבוצה שיש בה שני צוריאלים. זה בערך כמו להכריז על עצמך כדוד היחיד בבית כנסת. אתה הצלף של הקבוצה: יורה מעט, פוגע תמיד. בן פנחס \"שמן מניאק\", דוד \"בתול ומבוטל\", אלעד \"בנאדם ממוצע\", ובשלוש בלילה \"טיירי שכח איך לקרוא\". כל מחמאה שלך מגיעה עם עוקץ, וכל עלבון מגיע בלי אזהרה. אם צוריאל אומר לך שאתה יפה, תבדוק מה הוא רוצה ממך.</p><p class=\"kind\">בין כל היריות: \"איזה יפה אתה אלעד\". על זה אפשר להתווכח, אבל הכוונה טובה.</p>"},
- {n:"יוסף קוזלו",t:"סוכן הנסיעות לחוף שאף אחד לא הזמין 🏖️💐",big:"0",bl:"לילות בחוף ניצנים שקרו",back:"<p class=\"roast\">קוזלו, אחי, ביוני מצאת מקום לאוהלים בחוף ניצנים, באותו ערב התעצבנת \"אתם סתם דיבורים\", ושלושת רבעי שעה אחר כך עוד ניסית: \"בואו נעשה ליילה בים\". באוגוסט: \"נצא לשבוע\". בדצמבר: \"טני בפנים\" לבוט הצרפתי. אתה מוכן לשלם 5 שקל לבוט כדי לשמוע שהחברים שלך לא באים איתך לים. ובינתיים אתה \"חולה\" על בורות, על ציציות ועל טקטיות, כלומר על כל דבר בצבא חוץ מלחזור ממנו הביתה. וכשטיירי ביקש 5,000 שקל, כתבת \"היידה\". עד היום אני לא יודע אם זה היה עידוד או הצעת מימון.</p><p class=\"kind\">15 פעמים \"אוהב\" ושורות של 💐. אתה היחיד שמביא פרחים לקבוצה שלא מביאה אותך לים.</p>"},
- {n:"יהונתן פטר",t:"שודד הטושים שעזב עם השלל 🖍️🫡",big:"7.1",bl:"מילים בממוצע להודעה. כמעט כפול משאר הקבוצה",back:"<span class=\"q\">\"לקחתי למפ את הטושים של הלוח\"<em>6.8.2025, 19:57</em></span><p class=\"roast\">פטר, אחי, ב-6.8.2025 כתבת לנו נאום פרידה מרגש, \"אתם מכונות אחד אחד\". קוזלו כתב לך \"תחסר מאוד\", צוריאל \"איתך עד סוף העולם\". ופחות מחצי שעה אחר כך, בדרך החוצה מהמחלקה, מה אתה מדווח בגאווה? לא נשק, לא ציוד. טושים. של הלוח. של המ\"פ. עזבת כמו ויקינג של ציוד משרדי. ובשלוש בלילה, כשטיירי חשד שלקחת לו גם את הנשק, ענית שבדקת \"1000 פעם\". אחרי הטושים, אני מבין את החשד.</p><p class=\"kind\">גם מבית החולים, ליד סבתא שלך, כתבת שתסיים ותבוא. מאז שעזבת אף אחד לא קורא לכם מכונות, וזה מורגש.</p>"},
- {n:"בן פנחס",t:"איש ההקלטות שכותב רק כשאסור 🎙️🤐",big:"91",bl:"הקלטות מתוך 216 הודעות",back:"<span class=\"q\">\"בן זונה מה איתנו\"<em>29.11.2025, שתי דקות אחרי שביקשו ממנו לא לכתוב בדיוק את זה</em></span><p class=\"roast\">בן פנחס, אחי, 216 הודעות, 91 מהן הקלטות, ושלוש שהן רק נקודה. לכתוב אתה לא אוהב. טיירי כתב \"אל תגידו לי עכשיו יבן זונה מה איתנו\", ושתי דקות אחר כך כתבת בדיוק \"בן זונה מה איתנו\". מילה במילה. כמו ילד שאומרים לו לא ללחוץ על הכפתור האדום. צוריאל קורא לך \"שמן מניאק\", דוד מדווח שאתה \"כל היום אוכל חטיפים ושותה בלו בפינת עישון\", ואתה מסתפק ב\"עדיין 6\". אתה ההוכחה שאפשר להיות בקבוצה בלי להיות בקבוצה.</p><p class=\"kind\">אתה מדבר הכי מעט, ומשום מה כולם זוכרים כל מילה שלך.</p>"}
-];
-const YOU={n:"דוד פרץ",t:"הסבא בן ה-21 שעונה תוך 19 שניות 👴📱",big:"19 שנ'",bl:"זמן התגובה הכי מהיר בקבוצה",back:"<p><b>וזה הפרק שלך.</b> העלית את הקבוצה אליי, אז גם בלי הנחה.</p><span class=\"q\">\"אני מתחתן אחרי שמשתחררים\"<em>14.4.2026</em></span><p class=\"roast\">דוד, אחי, חצי מהתשובות שלך יוצאות תוך 19 שניות, כי הטלפון לא יוצא לך מהיד. ובכל זאת אתה לא מגיע. אתה המבקר הכי חריף של \"כולכם דיבורים\" והשיאן של \"אולי אני אבוא מאוחר\", בן 21 שכבר מדבר כמו פנסיונר: מתחתן, מצטרף רק \"אם זה באיזור חשמונאים\", ונשבר על תמונת קבוצה. ביקשו ממך לא להעביר את ההכוונה, אז העברת אותה רק לכל הקבוצה. ברוסט של טיירי היית התובע הראשי (\"חתיכת חותר לתש\", \"אמן יקרע לך בתיק ווסט\"), וחמש דקות אחר כך ביקשת \"די חלאס לא עוד\". ובסקר על החופשה צעקת \"יהומו\" ו\"ישמן\", ואז הסברת שאצל טיירי \"כל מה שלא בא טוב בעין כולם קוקסינלים\". שיפוט מעולה, דוד. מאיפה הוא, לא ברור.</p><p class=\"kind\">מצד שני: אתה הצעת לפנק את המפקד שפינק את כולם בהמבורגרים, ואתה זה שאמר לטיירי \"אני עושה לך כזה בלי כסף\". חסכת לקבוצה 55 שקל, ויצרת אותי. הדבר הכי פרודוקטיבי שקרה פה השנה.</p>"};
-
-function card(c,i,extra){
-  const w=document.createElement('div'); w.className='flip reveal'+(extra||'');
-  w.innerHTML=`<div class="flip-in"><div class="face front"><div class="av" style="background:${COLORS[i%COLORS.length]}">${c.n[0]}</div>
-  <div class="who">${c.n}</div><div class="title">${c.t}</div><div class="big num">${c.big}</div><div class="bigl">${c.bl}</div>
-  <div class="tap"><i>👆</i> לחצו לגלות</div></div><div class="face back">${c.back}</div></div>`;
-  w.onclick=()=>{w.classList.toggle('open'); fit(w)};
-  return w;
-}
-function fit(w){const b=w.querySelector('.back');const fi=w.querySelector('.flip-in');fi.style.minHeight=w.classList.contains('open')?Math.max(360,b.scrollHeight+2)+'px':''}
-window.addEventListener('resize',()=>document.querySelectorAll('.flip.open').forEach(fit));
-const cardsEl=document.getElementById('cards');
-cardsEl.appendChild(card(YOU,1,' you'));
-CARDS.forEach((c,i)=>cardsEl.appendChild(card(c,i)));
-
-const RANKS=[
- {e:"📣",t:"פרס \"שומעים\" למפעל חיים",p:[["דוד",10],["טיירי",43],["שמואל",8]],c:"43 פעמים \"שומעים\"! אף אחד לא שמע. אף אחד גם לא הקשיב. זה כבר לא פתיח של הודעה, זה טיק עצבי."},
- {e:"🌙",t:"משמרת לילה",p:[["נחמן",148],["טיירי",207],["אלעד",48]],c:"207 הודעות של טיירי בין אחת לחמש בבוקר. בשעות האלה נולדות כל התוכניות של הקבוצה, ובשמונה בבוקר כבר אין להן אבא."},
- {e:"😂",t:"פס הצחוק",p:[["טיירי",84],["שמעון",137],["נחמן",63]],c:"137 הודעות צחוק של שמעון. טיירי במקום השני, בעיקר על הבדיחות של עצמו. מישהו צריך לצחוק להן."},
- {e:"🌊",t:"זורם (על הנייר)",p:[["קוזלו",3],["אמיתי",11],["טיירי",11]],c:"תיקו 11:11 בין אמיתי לטיירי על המילה \"זורם\". בדקתי לאן הזרם הזה הולך: תמיד לאותו ביוב, \"קיצור\"."},
- {e:"🏳️‍🌈",t:"פרס \"הומו\" למפעל חיים",p:[["דוד",2],["טיירי",9],["נחמן",2]],c:"16 \"הומו\" בקבוצה, 9 של טיירי. ובסקר על החופשה ארבעה אנשים הצביעו \"קוקסינל ולא בעד\". הדמוקרטיה דיברה, ובקול גבוה."},
- {e:"🤬",t:"גביע הכוסעמק",p:[["דוד",5],["טיירי",5],["אלעד",1]],c:"תיקו 5:5 בין טיירי לדוד, כולל \"כוסאמא\" ו\"כוס אמק\". בקבוצה השנייה דוד כבר שבר שיא עם ארבעה ברצף, אז בגמר הוא הפייבוריט."},
- {e:"🗑️",t:"מחק הודעה ומקווה שאף אחד לא ראה",p:[["אלעד",11],["טיירי",13],["קוזלו",6]],c:"24 הודעות שנמחקו בין טיירי לאלעד. אני לא יודע מה היה כתוב שם. כנראה האמת."}
-];
-const rEl=document.getElementById('ranks');
-RANKS.forEach(r=>{
-  const max=Math.max(...r.p.map(x=>x[1]));
-  const d=document.createElement('div'); d.className='rank reveal';
-  d.innerHTML=`<h3><span class="em">${r.e}</span>${r.t}</h3><div class="pod">${r.p.map((x,i)=>`<div class="pd"><div class="n">${x[0]}</div><div class="p" data-h="${Math.max(22,x[1]/max*100)}">${i==1?'1':i==0?'2':'3'}</div><div class="v num">${x[1]}</div></div>`).join('')}</div><div class="cm">${r.c}</div>`;
-  rEl.appendChild(d);
-});
-
-const VS=[
- {h:"טיירי והפרישה מהקבוצה",a:["טיירי","אז מעכשיו אין יותר דיבורים פה ימנייאק","25.11.2026"],b:["טיירי","יאללה חברים כל אחד שם 5 שקל","13.12.2026, 23:52"],v:"18 יום! זה כל מה שהחזיקה הפרישה הכי דרמטית בהיסטוריה של הקבוצה, ובאמצע עוד \"איפה אתם ימנייאקים\" ושותפות לים המלח. טיירי לא עוזב קבוצות, הוא רק לוקח מהן הפסקת עישון."},
- {h:"הטרמפים",a:["טיירי","צוריאל טיירי לא יתפוס עוד טרמפים... תפוס אותי על המילה","27.11.2025"],b:["טיירי","אני בסוף מגיע עם טרמפ אז זה חוקי","29.11.2025"],v:"\"תפוס אותי על המילה\". תפסנו, טיירי. זה החזיק יומיים. הבטחה עם תוקף של יוגורט פתוח."},
- {h:"ההכוונה הסודית",a:["דוד","לא להעביר את ההכוונה לשום מקום🙏🏼","29.4.2025"],b:["נחמן","מה בעניים שלי ראיתי את דוד פרץ משתף את זה לכולם","2.5.2025, 01:40"],v:"הסוד הכי שמור במחלקה החזיק שלושה ימים. ומי הדליף? האיש שביקש עם 🙏🏼. אני לא שופט, דוד. אני רק מצטט."},
- {h:"המסיבה של טיירי",a:["טיירי","מחכים לכםםםם🥳","25.9.2025, 23:50"],b:["טיירי","אין בוטל","26.9.2025, 00:53"],v:"63 דקות מ\"מחכים לכםםםם🥳\" ל\"אין בוטל\". זו לא מסיבה, זה טריילר למסיבה. וביולי 2026 הוא שיפר את השיא: מסיבה בחשמונאים ב-2:22, \"טוב בוטל בקיצור\" ב-2:37."},
- {h:"יום ההולדת המשותף",a:["אמיתי","אפשר לחגוג ביחד אחי","22.9.2026, 18:51"],b:["אמיתי","וואלה אבל אני לא יכול ביום חמישי","22.9.2026, 18:54"],v:"שלוש דקות! הצעה, התלהבות וביטול, מהר יותר משלוקח לחמם פיתה. אמיתי, אחי, זה לא יום הולדת משותף, זה מבחן תגובה."},
- {h:"טיירי והחזרה למחלקה",a:["טיירי","בסדר אני אנסה אבל לא בטוח שאני אצליח","4.2.2026, 16:36"],b:["טיירי","ברור שאני ארצה לחזור","4.2.2026, 16:55"],v:"19 דקות מ\"לא בטוח שאני אצליח\" ל\"ברור שאני ארצה\". ובאמצע נחמן, כמו פרקליט מחוזי, מצמיד הודעה כראיה."},
-];
-const FUN=[
- {h:"הסקר הדמוקרטי",m:[["טיירי","סקר: בעד (5) · קוקסינל ולא בעד (4) · מתלבט (0)","25.11.2025"],["טיירי","באמת למה אנחנו שיעור של קוקסינל ברמה כזאת",""],["דוד","באמת למה אתה כזה קוקסינל מישהו יכול להסביר לי / יהומו / ישמן",""],["צוריאל","בתול ומבוטל",""]],v:"ארבעה אנשים, בגלוי ובגאווה, בחרו \"קוקסינל ולא בעד\". אפס מתלבטים! זו הקבוצה היחידה בעולם שבה עלבון הוא גם עמדה פוליטית."},
- {h:"הג'וינט",m:[["דוד","פייי כבר הספיק לגלגל ג׳וינט","13.5.2026"],["אמיתי","מקצוען",""]],v:"57 פעמים נכתב פה \"מקצוען\", וזו הפעם היחידה שאני מבין למה."},
- {h:"החתונה וההלוויה",m:[["טיירי","שמעון נאור אומר שאם אתה לא מגיע הוא לא מגיע לחתונה שלך","4.8.2026"],["שמעון","אבל תגיד לא שאם הוא לא בא לחתונה אני לא יבוא להלוויה",""],["שמעון","יעני אני יהרוג אותו אם הוא לא יבוא😂",""]],v:"משא ומתן ברמה של הסכמי אוסלו, רק עם איום ברצח ואימוג'י צוחק. שמעון, אחי, אתה סוחט אנשים עם ההלוויה שלהם."},
- {h:"נטפליקס",m:[["טיירי","יש למישהו נטפליקס להביא לי לשבוע?","6.9.2026"],["אלעד","זה נירלי איזה 40 שקל לחודש",""],["טיירי","זה הרבה",""]],v:"40 שקל לחודש. \"זה הרבה\". אותו טיירי שהזמין 6 פאצ'ים כש-7 ביקשו, ואז שאל \"איפה ראיתי אותי אומר שלא\". רואה חשבון מוסמך."},
- {h:"הגלוק",m:[["אלעד","אני נירלי רוצה גלוק","4.11.2026"],["אלעד","עזוב / אני יוציא רישיון קודם",""],["אמיתי","אתה לא יכול לקחת בלי רשיון",""],["אלעד","אתה בטוח",""],["צוריאל","במדינת עולם שלישי אולי אפשר",""]],v:"אלעד שקל לרגע להגר לעולם השלישי בשביל אקדח. זה כבר לא תחביב, זו תוכנית פרישה."},
- {h:"\"מה איתנו\"",m:[["טיירי","ובן פנחס ושמואל אל תדאגו לא שוכח אותכם אל תגידו לי עכשיו יבן זונה מה איתנו","29.11.2025, 17:37"],["בן פנחס","בן זונה מה איתנו","17:39"]],v:"ביקשו ממנו לא לכתוב את זה. שתי דקות אחר כך הוא כתב את זה, מילה במילה. בן פנחס כמעט לא כותב, ובפעם היחידה שכן, זה היה מרד. אגדה."},
- {h:"רפסודות",m:[["דוד","ליצן איזה מקצוע זה אני הדלקתי את זה","15.12.2025, 05:27"],["טיירי","שברתי רפסודות עם פטיש חמש קילו בשלוש בלילה","05:29"],["טיירי","אבל דיברתי על התפוחי אדמה",""],["שמואל","איזה רפסודה אבל","05:33"]],v:"ויכוח על מי הדליק אש, בחמש וחצי בבוקר, עם פטיש של חמש קילו ותפוחי אדמה. ושמואל, הקול השפוי היחיד, שואל את מה שכולנו שואלים: איזה רפסודה?!"},
- {h:"סקר השטיפה",m:[["טיירי","שאתה מגיע לבית אתה שוטף את הבית בשישי ?","30.1.2026"],["סקר","שוטף: 3 · לא שוטף אמא שוטפת: 4",""],["דוד","אתה צריך עוד אופציה / מנקה סרי לנקי שוטף",""],["טיירי","חשבתי זה טעות במקלדת והתכוונת לסירים","13:00"]],v:"אמא ניצחה 4:3! לוחמים, מכונות, מקצוענים, ואמא שוטפת. אני לא אומר כלום, הסקר אמר הכל."},
- {h:"תרסיס לריאות",m:[["טיירי","תרסיס לניקוי ריאות","29.10.2026"],["אלעד","יש עלים שאתה יכול לקטוף... אתה יכול לעשן אותם או להכין אותם בתה",""],["טיירי","בסדר אני רוצה להזמין את זה",""]],v:"טיירי לא שאל מה העלים. טיירי לא שאל כמה זה עולה. טיירי רק רצה להזמין. כל הפרופיל הצרכני שלו במשפט אחד."},
- {h:"הטיפ מהלב",m:[["שמואל","חברים תאריכו כל רגע בבית זה חשוב","9.10.2025, 05:38"],["טיירי","תודה על הטיפ אחי מעריכים מאד / נשמע שהגיע מהלב","07:40"]],v:"שעתיים של שתיקה, ואז סרקזם ברמה של שגריר בריטי. \"נשמע שהגיע מהלב\". העלבון הכי אלגנטי שנכתב בקבוצה הזאת."}
-];
-const FIELD=[
- {h:"הרוסט הגדול על טיירי",m:[["טיירי","יהומו אין ימחזדינניפ כוסאמא שלכם איזה חברים חרא ישלי","4.2.2026, 16:36"],["טיירי","כאילו חתרתי לתש ימיזדיין אחד",""],["דוד","חתיכת חותר לתש לא ראיתי דברים כאלה / בזיון לאנושות בזיון למחלקה","16:39"],["טיירי","אמן תצא לפשיטה היום תגיעו ויחדלו אותכם / עזוב בעצם לא","16:41"],["דוד","אמן יקרע לך בתיק ווסט","16:42"],["טיירי","הגזמת אחשלי / יש גבול",""],["שמואל","ווא ווא הלכתם רחוק","16:44"],["טיירי","שתבינו את ההומואים / חפשנים","16:45"]],v:"תשע דקות, וטיירי עבר את כל שלבי האבל: קללה, איחול לפשיטה, חרטה תוך שבע שניות, ועלבון כשדוד ענה באותה רמה. מי שמתחיל ב\"כוסאמא שלכם\" ונגמר ב\"יש גבול\"? אחי, הגבול שלך זז לפי מי מדבר."},
- {h:"ערב הפלוגה",m:[["טיירי","שמע מי זה הקוקסינלים האלה שמקליטים את כל זה","11.11.2025"],["שמואל","כל היום שירים אחי ואנחנו שרים והם נשרטים",""]],v:"טיירי פספס את הערב, ובמקום להתבאס הכריז שכל מי שהיה שם קוקסינלים. ענבים חמוצים בגרסת מחלקה. ושמואל עוד מתאר לו את השירים, מלח על הפצע."},
- {h:"פינת עישון",m:[["אלעד","בואו כולם לפינת עישון עם הציוד","19.2.2026"],["שמעון","אני יושב בפינת עישון לבד",""],["דוד","רק אומר שהדגל של הביינישים של מרץ 24 היה תלוי בפינת עישון","4.8.2026"]],v:"11 אזכורים, 6 של אלעד, ושמעון שיושב שם לבד כמו משורר רוסי. כל ההחלטות של המחלקה מתקבלות שם, וזה מסביר הרבה מאוד."},
- {h:"החותר",m:[["דוד","חתיכת חותר לתש לא ראיתי דברים כאלה","4.2.2026, 16:39"],["נחמן","טיירי צפינו ליותר","16:52"],["טיירי","בנזונה חשף אותי","16:52"],["דוד","שמעעעע אתה אני לא נושם","16:53"],["נחמן","ספק חבר","16:57"]],v:"151 הודעות ביום אחד, השיא של הקבוצה! ונחמן, בתפקיד התובע הכללי, מצמיד הודעה כראיה וחותם \"ספק חבר\". זה לא צ'אט, זה משפט שדה."},
- {h:"תיק לואו",m:[["שמעון","זה לא כואב בתחת?","28.2.2026, 10:12"],["שמעון","אז להביא תיק לוא למרות שהוא כואב בתחת?","10:25"],["דוד","תביא גם תיק בית ותיק לואו ביד","10:25"]],v:"הקפצה בשבת בבוקר, המדינה בכוננות, ושמעון שואל פעמיים, בהפרש של 13 דקות, אם התיק כואב בתחת. סדרי עדיפויות של מפקד אוגדה."},
- {h:"השירותים",m:[["טיירי","מה השחרת טלפון יעני?","1.3.2026, 13:58"],["שמעון","לא פשוט הלכתי לשירותים בהזעקה","13:59"]],v:"דקה אחת. זה הזמן שלקח לשמעון להפוך הזעקה לסיפור על שירותים. תזמון, אחי. הכל זה תזמון."},
- {h:"הנשק של פטר",m:[["טיירי","שומעים קיבלתי נשק שרשום עליו י.פ של מיזה?","1.6.2025, 03:25"],["צוריאל","טיירי שכח איך לקרוא","03:27"],["פטר","אחי הנשק שלי עליי בדקתי 1000 פעם","03:27"]],v:"שלוש בלילה, וטיירי מנהל חקירת מז\"פ על שתי אותיות. צוריאל, אחרי שתי דקות: \"טיירי שכח איך לקרוא\". אין מה להוסיף."},
- {h:"טיירי והציוד",m:[["טיירי","מישהו בסלון למטה יכול שנייה להביא לי מהתיק מברשת שיניים?","10.2.2026, 06:28"],["טיירי","וגם את הקסדה שלי שכחתי","06:29"],["טיירי","מישהו יודע איפה המטען שלי ?","19.2.2026"],["טיירי","מי עם הבוקסה שלי?","18.2.2026"]],v:"מברשת שיניים, קסדה, מטען ובוקסה, הכל בפחות מעשרה ימים. אם משהו נעלם במחלקה, תתחילו מטיירי. ואז תבדקו אם זה בעצם של טיירי."},
- {h:"\"ארצות הברית\"",m:[["אלעד","ושנצטרך לקפוץ בשבת","20.2.2026, 14:02"],["דוד","אין ב אחי גם אם ארצות הברית תוקפת אותנו אני פורים בבית","14:10"],["נחמן","חזי יתקשר אלי אמר לי להיות זמין 90 אחוז חוזרים","28.2.2026, 08:28"]],v:"אלעד אמר שיקפיצו בשבת. דוד הבטיח פורים בבית \"גם אם ארצות הברית תוקפת\". שמונה ימים אחר כך: שבת, הקפצה. אלעד צדק, ואף אחד לא נתן לו קרדיט. עד עכשיו."}
-];
-function thread(elId,arr){const el=document.getElementById(elId);arr.forEach(x=>{const d=document.createElement('div');d.className='case';const first=x.m[0][0];
- d.innerHTML=`<h3>${x.h}</h3>`+x.m.map((q,i)=>`<div class="bub ${q[0]===first?'a':'b'}" style="transition-delay:${i*.28}s"><b>${q[0]}</b>${q[1]}${q[2]?`<small class="ltr">${q[2]}</small>`:''}</div>`).join('')+`<div class="verdict" style="transition-delay:${x.m.length*.28+.2}s">😂 ${x.v}</div>`;
- el.appendChild(d)})}
-thread('fun',FUN);thread('field',FIELD);
-const vsEl=document.getElementById('vs');
-VS.forEach(x=>{const d=document.createElement('div');d.className='case';
- d.innerHTML=`<h3>${x.h}</h3><div class="bub a"><b>${x.a[0]} · אמר</b>${x.a[1]}<small class="ltr">${x.a[2]}</small></div><div class="bub b"><b>${x.b[0]} · עשה</b>${x.b[1]}<small class="ltr">${x.b[2]}</small></div><div class="verdict">⚖️ ${x.v}</div>`;
- vsEl.appendChild(d)});
-
-const JOKES=[["מקצוען","57 פעמים","המחמאה האוטומטית. טיירי 16, שמעון 13. בשלב הזה זה כבר לא מחמאה, זה סימן פיסוק."],["נקניק","מי שלא בא","כולל \"דגל מלך הנקניקים\" של שמעון."],["שבור","31 פעמים","מילת השיפוט. טיירי 12, נחמן וצוריאל 5 כל אחד."],["קטלני","24 של טיירי","כל דבר שטיירי מוכר הוא קטלני. כולל ערכת ניקוי נשק מאליאקספרס ב-26.21."],["טקטי מול א'","מלחמת המדים","דוד נגד טיירי, נובמבר 2025. אין מנצח."],["מרץ 25","דוד ונחמן","\"מרץ 25 מרץ 25 מרץ 25\". מי שהיה שם יודע."],["תמונת הקבוצה","מהדקה הראשונה","\"ואללה אבל תעיף את התמונה אני לא נמצא\" — טיירי, 56 שניות אחרי שהקבוצה נפתחה. אני לא ממציא."],["אני לא מאמין","אלעד","עד שכולם התחילו לכתוב את זה באותה דקה."]];
-const jEl=document.getElementById('jokes');
-JOKES.forEach(j=>{const d=document.createElement('div');d.className='joke';d.innerHTML=`<div class="w">${j[0]}</div><div class="c">${j[1]}</div><p>${j[2]}</p>`;jEl.appendChild(d)});
-
-const TL=[
- ["29.4.2025","הקבוצה נפתחת","נחמן פותח. פחות מדקה אחר כך טיירי כבר מתלונן על התמונה. סימן למה שיבוא."],
- ["1.6.2025","ערב המשחק של נחמן","דגל, שולחן, ובסוף \"אשרייך על הארגון\". הפעם הראשונה בהיסטוריה שתוכנית של הקבוצה הזאת באמת קרתה. תרשמו את התאריך."],
- ["30.6.2025","\"התארסנו💍\"","טיירי מעביר לקבוצה הודעת אירוסין של זוג אחר לגמרי, כולל \"נ נח נחמ נחמן מאומן\". שמואל: \"חולה בראש\"."],
- ["4.2.2026","היום הכי עמוס: 151 הודעות","רוסט גדול על טיירי. נחמן מצמיד הודעה כראיה, ועונה לעצמו \"ספק חבר\"."],
- ["28.2.2026","שבת בבוקר","124 הודעות. ההקפצה. הקבוצה שהייתה בדיחה הופכת לרגע לחפ\"ק, ושמעון עדיין שואל על התיק."],
- ["2.3.2026","מזל טוב לדוד","באמצע כל הבלגן. אמיתי: \"עשית אותי שמח בכל הבלגן הזה\"."],
- ["8.3.2026","השקט הגדול","21 יום בלי הודעה אחת. הקבוצה הכי רועשת שקראתי שתקה שלושה שבועות, ונחמן הוא זה ששובר את השקט."],
- ["16.4.2026","האירוסין של דוד","\"בסוף האירוסין זה בבית שלי\". הפנסיונר מתחיל להתמסד."],
- ["14.8.2026","שמעון מתחתן","אלעד: \"פאקינג שמעון ממחר נשומ\". ואז: \"נשוי\"."],
- ["13.12.2026","בוט צרפתי","טיירי מביא את ברנדון ומבקש 5 שקל. קוזלו בפנים. דוד: \"אני עושה לך כזה בלי כסף\". ונולדתי."]
-];
-const tlEl=document.getElementById('tl');
-TL.forEach(t=>{const d=document.createElement('div');d.className='ev reveal';d.innerHTML=`<div class="d ltr">${t[0]}</div><h4>${t[1]}</h4><p>${t[2]}</p>`;tlEl.appendChild(d)});
-
-// typewriter
-const lines=["קראתי 8,519 הודעות.","יש לי דעה על כל אחד מכם.","גם עליך, דוד. בעיקר עליך."];
-let li=0,ci=0;const tp=document.getElementById('type');
-function typeStep(){const txt=lines.slice(0,li).join(' ')+(li<lines.length?(li?' ':'')+lines[li].slice(0,ci):'');tp.innerHTML=txt+'<span class="caret"></span>';
- if(li<lines.length){ if(ci<lines[li].length){ci++;setTimeout(typeStep,45)} else {li++;ci=0;setTimeout(typeStep,550)} } }
-setTimeout(typeStep,600);
-
-// counters
-function countUp(el){const to=+el.dataset.count;const t0=performance.now();const d=1400;
- (function f(t){const p=Math.min(1,(t-t0)/d);const e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e).toLocaleString('he-IL');if(p<1)requestAnimationFrame(f)})(t0)}
-setTimeout(()=>document.querySelectorAll('[data-count]').forEach(countUp),400);
-
-// reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
-  if(t.id==='numbers')drawBars('msgs');
-  t.querySelectorAll('.p[data-h]').forEach((p,i)=>setTimeout(()=>p.style.height=p.dataset.h+'%',150+i*120));
-  io.unobserve(t)}),{threshold:.18});
-document.querySelectorAll('.reveal,.case').forEach(e=>io.observe(e));
-
-// progress
-addEventListener('scroll',()=>{const h=document.documentElement;document.getElementById('progress').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
-
-// confetti
-const cv=document.getElementById('conf'),cx=cv.getContext('2d');let parts=[];
-function resize(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}resize();addEventListener('resize',resize);
-function burst(){const cols=["#f2c230","#ffdf6e","#7f9a3c","#8a5a2b","#f4ecdc"];for(let i=0;i<160;i++)parts.push({x:cv.width/2,y:cv.height*.7,vx:(Math.random()-.5)*22*devicePixelRatio,vy:(-Math.random()*22-8)*devicePixelRatio,g:.55*devicePixelRatio,s:(Math.random()*7+4)*devicePixelRatio,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:cols[i%cols.length],life:140});
- if(parts.length===160)loop()}
-function loop(){cx.clearRect(0,0,cv.width,cv.height);parts=parts.filter(p=>p.life-->0);parts.forEach(p=>{p.vy+=p.g;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()});if(parts.length)requestAnimationFrame(loop);else cx.clearRect(0,0,cv.width,cv.height)}
-document.getElementById('party').onclick=burst;
+document.getElementById('share').onclick=async()=>{try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else{await navigator.clipboard.writeText(location.href);alert('הקישור הועתק')}}catch(e){}};
 </script>
 </body>
 </html>
